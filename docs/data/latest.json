@@ -1,28 +1,27 @@
 {
- "generated_at": "2026-11-28T23:46+09:00",
- "date": "2026-11-28",
+ "generated_at": "2026-11-30T07:53+09:00",
+ "date": "2026-11-30",
  "session": "morning",
- "key": "2026-11-28-morning",
+ "key": "2026-11-30-morning",
  "intraday": null,
  "sample": false,
- "headline": "AI 우려 완화에 나스닥 2.3%↑, 반도체 4.7% 급등…20일선은 아직 하회",
+ "headline": "미국 증시 급반등에도 나스닥은 20일선 아래, 고용지표 앞두고 관망",
  "commentary": {
-  "us": "미국 증시는 AI·기술주 반등에 힘입어 3대 지수가 모두 올랐다. 나스닥 종합은 2.31%, 나스닥 100은 2.61%, S&P 500은 1.6%, 다우는 1.18% 상승했다. 필라델피아 반도체 지수는 4.69% 급등했으나 20일 고점 대비로는 여전히 14.05% 낮다. VIX는 11.16% 내린 23.81로 변동성 완화가 확인됐다. 나스닥 종합은 20일 이동평균(24,609.76)을 여전히 1.95% 밑돌고 있다.",
+  "us": "27일(현지시각) 미국 증시는 3대 지수가 일제히 올랐다. 나스닥 종합은 2.31%, S&P 500은 1.60%, 다우는 1.18% 상승했다. 필라델피아 반도체 지수가 4.69% 급등하며 상승을 주도했고, VIX는 11.16% 내린 23.81을 기록했다. 다만 나스닥 종합은 20일 이동평균선(24,610)을 1.95% 밑돌고 20일 고점 대비 6.24% 낮아 추세 회복은 아직 확인되지 않았다.",
   "kr": "",
-  "macro": "미국채 10년물 금리는 4.936%로 0.088%p 올라 1.82% 상승했다. 달러 인덱스는 104.01로 0.33% 올랐지만, 원/달러 환율은 1,333.9원으로 0.72% 하락했다. WTI는 83.08달러로 0.72% 내렸고, 금은 3,639.6달러로 2.94% 올랐다.",
-  "crypto": "비트코인은 5만 9,161달러로 1.18% 하락했으며, 원화 환산가는 8,045만 6,000원으로 김치 프리미엄은 1.95%이다. 이더리움(-1.08%), 솔라나(-1.57%), 리플(-1.04%) 등 주요 코인도 약세였다. 공포탐욕지수는 10으로 극단적 공포 구간이 이어지고 있어, 미국 증시의 기술주 반등이 코인 시장으로는 이어지지 않았다."
+  "macro": "미국채 10년물 금리는 4.936%로 0.088%포인트 올랐다. 금 가격은 3.75% 급등한 3,668.5달러, WTI는 0.72% 내린 83.08달러였다. 원/달러 환율은 1,333.04원으로 0.78% 하락했다.",
+  "crypto": "비트코인은 59,237달러로 0.14% 내렸고, 국내 시세는 8,043만 원으로 김치 프리미엄은 1.86% 수준이다. 이더리움과 엑스알피도 1%대 약세를 보였다. 공포탐욕지수는 11로 '극단적 공포' 구간이 이어져 위험자산 전반의 투자심리가 위축된 상태다."
  },
  "crypto": {
   "coins": [
    {
     "symbol": "BTC",
     "name": "비트코인",
-    "price": 59161.1797,
-    "change": -705.1914,
-    "pct": -1.18,
-    "date": "2026-11-28",
+    "price": 59237.0781,
+    "change": -84.3438,
+    "pct": -0.14,
+    "date": "2026-11-29",
     "spark": [
-     75223.1484,
      73720.1172,
      73964.4688,
      71342.9688,
@@ -41,21 +40,21 @@
      60378.1992,
      60494.7109,
      59866.3711,
-     59161.1797
+     59321.4219,
+     59237.0781
     ],
-    "krw": 80456000.0,
-    "krw_pct": -0.97,
-    "premium": 1.95
+    "krw": 80431000.0,
+    "krw_pct": -0.45,
+    "premium": 1.86
    },
    {
     "symbol": "ETH",
     "name": "이더리움",
-    "price": 1643.22,
-    "change": -17.8633,
-    "pct": -1.08,
-    "date": "2026-11-28",
+    "price": 1633.66,
+    "change": -12.3309,
+    "pct": -0.75,
+    "date": "2026-11-29",
     "spark": [
-     2131.4985,
      2050.1809,
      2055.8762,
      2016.8297,
@@ -74,21 +73,21 @@
      1690.769,
      1687.7418,
      1661.0833,
-     1643.22
+     1645.991,
+     1633.66
     ],
-    "krw": 2234000.0,
-    "krw_pct": -1.02,
-    "premium": 1.92
+    "krw": 2218000.0,
+    "krw_pct": -1.07,
+    "premium": 1.85
    },
    {
     "symbol": "XRP",
     "name": "엑스알피(리플)",
-    "price": 0.9381,
-    "change": -0.0099,
-    "pct": -1.04,
-    "date": "2026-11-28",
+    "price": 0.9279,
+    "change": -0.0111,
+    "pct": -1.18,
+    "date": "2026-11-29",
     "spark": [
-     1.0969,
      1.0557,
      1.0528,
      1.0399,
@@ -107,21 +106,21 @@
      0.9369,
      0.9429,
      0.948,
-     0.9381
+     0.939,
+     0.9279
     ],
-    "krw": 1276.0,
-    "krw_pct": -0.78,
-    "premium": 1.97
+    "krw": 1260.0,
+    "krw_pct": -1.41,
+    "premium": 1.87
    },
    {
     "symbol": "BNB",
     "name": "바이낸스코인",
-    "price": 550.67,
-    "change": -3.5108,
-    "pct": -0.63,
-    "date": "2026-11-28",
+    "price": 548.1,
+    "change": -3.5801,
+    "pct": -0.65,
+    "date": "2026-11-29",
     "spark": [
-     690.0752,
      679.5909,
      679.5052,
      656.0533,
@@ -140,19 +139,19 @@
      553.5673,
      553.1615,
      554.1808,
-     550.67
+     551.6801,
+     548.1
     ],
-    "krw_est": 734539
+    "krw_est": 730639
    },
    {
     "symbol": "SOL",
     "name": "솔라나",
-    "price": 70.46,
-    "change": -1.1203,
-    "pct": -1.57,
-    "date": "2026-11-28",
+    "price": 70.26,
+    "change": -0.1983,
+    "pct": -0.28,
+    "date": "2026-11-29",
     "spark": [
-     86.5493,
      83.2603,
      83.3211,
      81.6607,
@@ -171,21 +170,21 @@
      70.3932,
      70.9328,
      71.5803,
-     70.46
+     70.4583,
+     70.26
     ],
-    "krw": 95800.0,
-    "krw_pct": -1.34,
-    "premium": 1.93
+    "krw": 95450.0,
+    "krw_pct": -0.52,
+    "premium": 1.91
    },
    {
     "symbol": "DOGE",
     "name": "도지코인",
     "price": 0.0565,
-    "change": -0.0011,
-    "pct": -1.97,
-    "date": "2026-11-28",
+    "change": -0.0002,
+    "pct": -0.33,
+    "date": "2026-11-29",
     "spark": [
-     0.0699,
      0.068,
      0.0675,
      0.0664,
@@ -204,21 +203,21 @@
      0.056,
      0.0564,
      0.0577,
+     0.0567,
      0.0565
     ],
-    "krw": 76.9,
-    "krw_pct": -1.79,
-    "premium": 2.04
+    "krw": 76.7,
+    "krw_pct": -0.65,
+    "premium": 1.84
    },
    {
     "symbol": "TRX",
     "name": "트론",
-    "price": 0.3002,
-    "change": -0.0004,
-    "pct": -0.15,
-    "date": "2026-11-28",
+    "price": 0.2977,
+    "change": -0.0017,
+    "pct": -0.57,
+    "date": "2026-11-29",
     "spark": [
-     0.3174,
      0.3175,
      0.3166,
      0.3154,
@@ -237,21 +236,21 @@
      0.3036,
      0.3037,
      0.3006,
-     0.3002
+     0.2995,
+     0.2977
     ],
-    "krw": 409.0,
-    "krw_pct": 0.25,
-    "premium": 2.14
+    "krw": 405.0,
+    "krw_pct": -0.74,
+    "premium": 2.05
    },
    {
     "symbol": "ADA",
     "name": "에이다",
-    "price": 0.1457,
-    "change": -0.0025,
-    "pct": -1.72,
-    "date": "2026-11-28",
+    "price": 0.1416,
+    "change": -0.004,
+    "pct": -2.75,
+    "date": "2026-11-29",
     "spark": [
-     0.177,
      0.1738,
      0.1744,
      0.1741,
@@ -270,21 +269,21 @@
      0.1458,
      0.1484,
      0.1483,
-     0.1457
+     0.1456,
+     0.1416
     ],
-    "krw": 199.0,
-    "krw_pct": -1.0,
-    "premium": 2.39
+    "krw": 193.0,
+    "krw_pct": -2.53,
+    "premium": 2.25
    },
    {
     "symbol": "LINK",
     "name": "체인링크",
-    "price": 9.138,
-    "change": -0.2183,
-    "pct": -2.33,
-    "date": "2026-11-28",
+    "price": 9.013,
+    "change": -0.025,
+    "pct": -0.28,
+    "date": "2026-11-29",
     "spark": [
-     10.6353,
      10.2771,
      10.1932,
      10.1319,
@@ -303,21 +302,21 @@
      9.0475,
      9.2702,
      9.3563,
-     9.138
+     9.038,
+     9.013
     ],
-    "krw": 12430.0,
-    "krw_pct": -2.28,
-    "premium": 1.98
+    "krw": 12240.0,
+    "krw_pct": -0.41,
+    "premium": 1.88
    },
    {
     "symbol": "AVAX",
     "name": "아발란체",
-    "price": 6.464,
-    "change": -0.1405,
-    "pct": -2.13,
-    "date": "2026-11-28",
+    "price": 6.29,
+    "change": -0.1702,
+    "pct": -2.63,
+    "date": "2026-11-29",
     "spark": [
-     8.6332,
      8.3705,
      8.5161,
      8.3444,
@@ -336,19 +335,20 @@
      6.6236,
      6.584,
      6.6045,
-     6.464
+     6.4602,
+     6.29
     ],
-    "krw": 8800.0,
-    "krw_pct": -1.84,
-    "premium": 2.06
+    "krw": 8530.0,
+    "krw_pct": -3.07,
+    "premium": 1.73
    }
   ],
   "fng": {
-   "value": 10,
+   "value": 11,
    "label": "극단적 공포",
-   "prev": 12
+   "prev": 10
   },
-  "usdkrw": 1333.9
+  "usdkrw": 1333.04
  },
  "etfs": {
   "us": [
@@ -977,16 +977,16 @@
   ]
  },
  "watch": [
-  "12/2 00:00(KST) ISM 제조업 PMI(11월) 발표로 경기 흐름을 확인할 필요가 있다.",
-  "12/4 00:00(KST) ISM 서비스업 PMI(11월)가 발표된다.",
-  "12/4 22:30(KST) 11월 고용보고서 발표를 앞두고 있으며, 12월 FOMC 직전 마지막 고용지표라는 점에서 금리 기대에 영향을 줄 수 있다."
+  "12/2(수) 00:00 ISM 제조업 PMI(11월) 발표, 현지 12/1 기준으로 경기 흐름 확인",
+  "12/4(금) 22:30 11월 고용보고서 발표, 12월 FOMC 직전 마지막 고용지표",
+  "나스닥 종합 20일선 24,610 회복 여부와 반도체 지수의 반등 지속 여부"
  ],
  "tags": [
-  "미국증시",
-  "AI",
+  "미국 증시",
   "반도체",
-  "금리",
-  "고용지표"
+  "AI",
+  "고용지표",
+  "금리"
  ],
  "indices": [
   {
@@ -2688,10 +2688,10 @@
   {
    "symbol": "KRW=X",
    "name": "원/달러 환율",
-   "price": 1333.9,
-   "change": -9.63,
-   "pct": -0.72,
-   "date": "2026-11-28",
+   "price": 1333.04,
+   "change": -10.49,
+   "pct": -0.78,
+   "date": "2026-11-29",
    "spark": [
     1344.8101,
     1342.9,
@@ -2712,19 +2712,18 @@
     1342.65,
     1342.97,
     1343.53,
-    1333.9
+    1333.04
    ],
    "unit": "krw"
   },
   {
    "symbol": "JPYKRW=X",
    "name": "원/엔 (100엔)",
-   "price": 8.4428,
-   "change": 0.0078,
-   "pct": 0.09,
-   "date": "2026-11-27",
+   "price": 8.335,
+   "change": -0.1078,
+   "pct": -1.28,
+   "date": "2026-11-29",
    "spark": [
-    8.4501,
     8.5125,
     8.4751,
     8.4679,
@@ -2743,19 +2742,19 @@
     8.4325,
     8.4298,
     8.435,
-    8.4428
+    8.4428,
+    8.335
    ],
    "unit": "krw100"
   },
   {
    "symbol": "EURKRW=X",
    "name": "원/유로",
-   "price": 1473.29,
-   "change": 0.15,
-   "pct": 0.01,
-   "date": "2026-11-27",
+   "price": 1457.2,
+   "change": -16.0901,
+   "pct": -1.09,
+   "date": "2026-11-29",
    "spark": [
-    1486.41,
     1504.6899,
     1503.96,
     1505.26,
@@ -2774,17 +2773,18 @@
     1461.37,
     1471.0601,
     1473.14,
-    1473.29
+    1473.29,
+    1457.2
    ],
    "unit": "krw"
   },
   {
    "symbol": "JPY=X",
    "name": "엔/달러",
-   "price": 159.515,
-   "change": 0.234,
-   "pct": 0.15,
-   "date": "2026-11-28",
+   "price": 159.476,
+   "change": 0.195,
+   "pct": 0.12,
+   "date": "2026-11-29",
    "spark": [
     157.915,
     158.469,
@@ -2805,19 +2805,18 @@
     159.262,
     159.215,
     159.281,
-    159.515
+    159.476
    ],
    "unit": "jpy"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "달러 인덱스",
-   "price": 104.01,
-   "change": 0.34,
-   "pct": 0.33,
-   "date": "2026-11-27",
+   "price": 104.035,
+   "change": 0.025,
+   "pct": 0.02,
+   "date": "2026-11-29",
    "spark": [
-    101.88,
     101.75,
     101.87,
     101.51,
@@ -2836,7 +2835,8 @@
     104.32,
     103.81,
     103.67,
-    104.01
+    104.01,
+    104.035
    ],
    "unit": "idx"
   },
@@ -2936,9 +2936,9 @@
   {
    "symbol": "GC=F",
    "name": "금",
-   "price": 3639.6001,
-   "change": 103.8,
-   "pct": 2.94,
+   "price": 3668.5,
+   "change": 132.7,
+   "pct": 3.75,
    "date": "2026-11-27",
    "spark": [
     3898.8999,
@@ -2960,7 +2960,7 @@
     3651.3999,
     3561.8999,
     3535.8,
-    3639.6001
+    3668.5
    ],
    "unit": "usd"
   }
@@ -2969,105 +2969,105 @@
  "news": [
   {
    "market": "us",
-   "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
-   "source": "조선일보",
-   "published": "Sat, 28 Nov 2026 01:06:42 GMT",
-   "note": "주간 나스닥 상승폭이 4월 이후 최대라는 점은 반등 강도를 보여주지만, 20일선 하회 상태라 추세 전환 여부는 추가 확인이 필요하다."
+   "title": "[뉴욕 마켓 브리핑](30일)",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKV2V4QXRKaG9ndC1RU0tXaUlxQnI1cGJjaG11UDllOThTaExBNEpDYzhLNjlZN0dpTjIxaEpvd3BJa2plZVRqbWktQnBOdXFrUDBURzNsOFltMTZFRHowSm9QWEY0THZIWmVINi1EclNkdw?oc=5",
+   "source": "KB Think",
+   "published": "Sun, 29 Nov 2026 22:23:12 GMT"
   },
   {
    "market": "us",
-   "title": "뉴욕증시, AI 우려 완화에 일제히 상승…나스닥 2.31%↑",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHNBMWpPcndyTHhJQzE5UGZ2ZHhnemthSDF0emhUaW5yZlZCUnVhUEtvVlVjYUFVMFl3XzdrV3ZMVEtQcFBRSkt0ZHFRa0s3b0lJdTJsU2RZdm1oWlpsSk1mY0t1RGoyVmQw?oc=5",
-   "source": "BBS불교방송",
-   "published": "Fri, 27 Nov 2026 23:30:00 GMT",
-   "note": "AI 우려 완화가 반등의 직접적 계기로 제시되어 있어, 기술주 수급이 이어질지가 관건이다."
+   "title": "[뉴욕증시 주간전망] 젠슨 황 청문회부터 오픈AI 상장 딜레마까지…고용·소비 향방 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSk02UHJyUTV3S001aTg2NFVhUWotem9Jd1ViNXhXRFdtSGhWSk1VRGw0LTRvanlqNnBiUGhEN01iWnBSN3hRUU1Lem84NW5yQldHaXRnYkk2Nk1CeWhPX0V5dU9CeE1hZlBSdHUza3RFczVMT18yRDhVR2lqNlhKclhVVHluc3Rh?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "Sun, 29 Nov 2026 21:56:38 GMT",
+   "note": "주간 전망의 핵심 변수는 고용·소비 지표와 AI 기업 이슈로, 반도체 반등의 지속성 판단에 영향을 줄 전망이다."
   },
   {
    "market": "us",
-   "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3% 올라",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xYW9mcWlsZ085bm15STZVUzU2b0JGaThZcXFXazBtcUZFWmRyUlBjWWJWUU04Zi1iNm5zeHBZTTlGcko5UVdrU2FMamUtcXU2VUJoUg?oc=5",
-   "source": "JTBC",
-   "published": "Fri, 27 Nov 2026 22:44:00 GMT"
+   "title": "나스닥, 하루 23시간 거래 시대 추진…글로벌 투자자 접근성 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVXRxTy1kQ1dVUXpfVVRlMGVnY29aSUNQRUVGbVA4OE1pTXFJbTFiVXF3ZDkwX09GcklrenlLdzBCQXRudVVxMWNZc1VXVTZBMlZBclhHZGkzZzAwS2Jja0lWTUtxdw?oc=5",
+   "source": "제민일보",
+   "published": "Sun, 29 Nov 2026 15:10:51 GMT",
+   "note": "나스닥의 거래 시간 확대는 장기적으로 글로벌 투자자 접근성을 넓히는 구조적 변화로 볼 수 있다."
   },
   {
    "market": "us",
-   "title": "뉴욕증시 일제히 상승…AI 투자 우려 완화",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02LW1mWVZ4SzJDTzEzNEdLdWpfQ1VOQWhmVUdpTHJWRXJLZ3RaTGw3Q3ZQT29CejN4RnlMOEdyRUN6RE1WMi1ic3Zuc1BCQ3psN05LdkpDZTlGQjRKMnhvTmNDblpqNzQ?oc=5",
-   "source": "연합뉴스TV",
-   "published": "Sat, 28 Nov 2026 02:32:00 GMT",
-   "note": "여러 매체가 같은 AI 투자 우려 완화 흐름을 전하고 있어 시장의 반등 이유가 비교적 일관되다."
+   "title": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b2VBNUdGNjVnRmVKci1PcmxWY1loZEZGUy11dERlUGE5Vl9uakVuczl2UEluejFCVzZUM2Jmb2ZfenV3Z2RsbUZtSU5KdkpKSDVvYWVzWUlseENaeUpwbW9hQXZySXAt?oc=5",
+   "source": "www.ebn.co.kr",
+   "published": "Sun, 29 Nov 2026 21:44:25 GMT"
   },
   {
    "market": "us",
-   "title": "뉴욕증시, AI·기술주 반등에 일제히 상승 마감‥나스닥 2.3%↑",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81RXk3eS11MnlVWnZPdGVmTHVRUGl3OW1qczBTNXU2RjBhRDVMOGZwN2xCanI2bXBYTUdIZENnRkF6V3RCN1JScFAwYkl0ZHVpQ2htSThILWF6ZDhtVW9GdGZ1aUZ3Sy1OTzVTUTRkb1pqcXg20gF0QVVfeXFMTmtUYm9XQlJ5RHp0Z001RGtiR0JKYXJMbl9yNWZkazBCM0FwektCUy1wbkxvbllObnhyYzdyR05WSUh2WWFuMEp1VXRiV3kxMDJHZS1tcW9nMzRSOWx2ZDY1R3VTVDRjZGQxX0VFWWFoVDlxcVQ?oc=5",
-   "source": "MBC 뉴스",
-   "published": "Fri, 27 Nov 2026 20:41:16 GMT"
+   "title": "[시황발자국] 11월 30일(월) 장전 시황 : 뉴욕증시 3대 지수상승 ·필라델피아 반도체 +4.69%! 10.7조 증안펀드 실탄 장전과 4.3조 국민성장펀드·상폐 기준 완화까지…",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3J3WGwzOUE5U2wycnlMSE9VRDJKU1N6S2Jwckp5b2JVYmN4RVQ3RUV4VXMxcmdNejNWWTVCM0c2SzFWTW0wSUFZS3c2UDQwZE5fZlctZWRManF3YkdkaVl0dFVrZ0h4bFBlSC1GSkFSd2tGMzBsV21sVUJPbndpZXIyQ0NQV01U?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "Sun, 29 Nov 2026 22:31:00 GMT"
   },
   {
    "market": "us",
-   "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3%↑(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZG1nMXE3bzNwbDBXVjNUUXowZ1hsSTRpeHdaaDk2eVpwSU9sT0JRS0R2VE9GcXB6aDJ5d0dtdEJ1MkV0ZzJsWjFLRmlsSGVPbFZiOEFCeHhFLXPSAWBBVV95cUxPZ2FyY2RlY2pORXd3OWl3V3BHQi04QVFOcXJTOWdPZWNrUG8tLV82TmJXMFZCb0RlRjB2cnZZUnpRb0VNNVVPSnROa3otTDJxZXNoaEQ4RHYyVHVjZTlNbEY?oc=5",
-   "source": "연합뉴스",
-   "published": "Fri, 27 Nov 2026 18:59:19 GMT"
+   "title": "[굿모닝 오늘의 증시] 앤트로픽 공모가 회복, AI 저가매수에 나스닥 2.3%↑",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11c1MyTERrUlR3QTlrczVGZzBuLUdFNWk0T0tRYnd4VVN1NlZVZHNoSFJjYVdGcVBXREp1Z1Bsd2hHMS1qaU85ek41aUtlMl9NaGNiLWpmTzA0eklfdTFobUt4OXRyRXlz?oc=5",
+   "source": "매일경제TV",
+   "published": "Sun, 29 Nov 2026 22:18:00 GMT",
+   "note": "AI 저가 매수에 따른 나스닥 2.3% 상승은 오늘 지수 반등의 핵심 근거로 해석된다."
   },
   {
    "market": "us",
-   "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...뉴욕 증시 '롤러코스터' 영향",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZm41aWVpcDlfbXRnTkIyZHZFeGFWeXYwZmNqalp3UXcwZUItcWFORWVYVzJobGNmMFJ6VmllTF9RZWMzSDVvNEdtcjZtQUlZQVFkY3RsVm1fa3h3T0E?oc=5",
+   "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
    "source": "YTN",
-   "published": "Fri, 27 Nov 2026 22:25:00 GMT",
-   "note": "블랙프라이데이 쇼핑 실적이 예년만 못했다는 보도는 소비 둔화 우려를 키울 수 있어 임의소비재 강세와 함께 볼 필요가 있다."
+   "published": "Sat, 28 Nov 2026 23:01:00 GMT",
+   "note": "주식 자산 비중이 역대 최대인 점은 하락장이 길어질 경우 소비 위축 리스크로 이어질 수 있다는 점에서 주목된다."
   },
   {
    "market": "kr",
-   "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtelVnUmZPU2NJYTBWbkVuR182ZDRyb0VvM2Y5OFlGYk83Qk12ZkhpbFpUZWg4NV9XS3BjdmVXcXlJdE80ZEhFU0tYV2huSGN6aEE?oc=5",
-   "source": "매일경제",
-   "published": "Sat, 28 Nov 2026 08:39:46 GMT"
+   "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
+   "source": "KBS 뉴스",
+   "published": "Sun, 29 Nov 2026 21:53:00 GMT"
   },
   {
    "market": "kr",
-   "title": "4,900선 탈환 코스피, 오를 일만 남았다는데… 이유는?",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vazQ4V2tCNTVZYUlESHk3UXVUOVo1Nmk4a1QxZ2liRU4tdVcxTEZNeDhPX19IX3R2T0tldUtPYTZtc25kcXRlRlBLYkIwR2tsbmQwVVIwU2k?oc=5",
-   "source": "네이버페이 머니스토리",
-   "published": "Sat, 28 Nov 2026 01:13:49 GMT"
+   "title": "[코스피·코스닥 전 거래일(27일) 주요공시]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1McWlZSWlLOUdzZXFlSzFwamJoMU1lUjk4TU83b0IyWk5HaDhPWGVZQmYxcEVSUkxINHN6YkJROTE3czRoeEpGV1hxZ1R2Ry1jU3gtMzQ4aDFaUlFxallQZ9IBYEFVX3lxTE1McWlZSWlLOUdzZXFlSzFwamJoMU1lUjk4TU83b0IyWk5HaDhPWGVZQmYxcEVSUkxINHN6YkJROTE3czRoeEpGV1hxZ1R2Ry1jU3gtMzQ4aDFaUlFxallQZw?oc=5",
+   "source": "연합뉴스",
+   "published": "Sun, 29 Nov 2026 21:05:01 GMT"
   },
   {
    "market": "kr",
-   "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82a0RFYUxkVWIzbThES1hQMm9VZS1MTDhYOTlmYmJqUi1SdVpqakNxYU9CWVJyQ21FYzRVRW5YN3p3OVhva1g1MTR6aGtJT2xZaXJvSEZzcS1wZw?oc=5",
+   "title": "개미 10명 중 7명 손실 폭탄 맞고도…“1년 뒤엔 오른다” 반등 기대감",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONDZZT2taTDBBRThJamRwaERGczlWMUJ1SjdvemtwQ0xPbjMzV3JRay1IRWdYdDNLaERoV0FIeWs1R2Y0UnVZNjhwZWFYeXNMTUc0U3FoSDEwalk?oc=5",
+   "source": "경기일보",
+   "published": "Sun, 29 Nov 2026 21:41:09 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52MjNqUWJHWk9vQTQ2LTRWdlFRZDFBU3pCbmZQb2ZCRVRoeVZ3TTNkaHNXZGRfazFQYW83Wlo0TUJfeHpyWTdzTEhpLUl6R3hNT3pCOEZ3N0JxTHE2YnZyNGZDWjlkSmYtUzB2UUJuaw?oc=5",
+   "source": "비즈워치",
+   "published": "Sun, 29 Nov 2026 22:30:03 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "[IPO 캘린더] [11/30~12/4] 유캐스트 코스닥 상장…KTE·태석광학 수요예측",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rXzRJTUIwSC12OW5WLWJRWDU0bjBZX2hYUUdnSW5TY01VNHRIRjhtUGJPdkg5ZTh2dllWYjkyaEJ5T2hjUlI0TFVaX1MxTmc?oc=5",
+   "source": "딜사이트",
+   "published": "Sun, 29 Nov 2026 22:00:00 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "코스피 4.3% 상승 4,900선 회복···코스닥 8%대 급등 700선 탈환",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNnY0aGc2cXZ4X3lQcENVV1QzUkhqYWJZa0tlOGprbHVFMjdGdF82WVVVcWJ2RlNrTzZqNUgzcXFnX0RHZERJbHhwNjVjQktubkl3emNlNHhNOW5lLWMtMVk4REhDTGxM?oc=5",
+   "source": "시사코리아저널",
+   "published": "Sun, 29 Nov 2026 16:58:14 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZQlhrWkJvbnVHdDVjMWotOHNBNFZWeVd3bThYalFZSXRlLUVXVWl0S2VHbUdiTklBY1VMVDhZai03SU8wM3lXLTNkWDRmQVFRUjdZQXNFelhnUQ?oc=5",
    "source": "한국경제",
-   "published": "Sat, 28 Nov 2026 03:00:04 GMT"
-  },
-  {
-   "market": "kr",
-   "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTkVVQWY1Q1hGVC1RQkNScTVzN3NfLTZZRlBOV1MwZ1dYS0xMdjN2TVpEdE42a1RtY3pHSFVSaHoyLTluV0s3eG42ZXJKVjNUUW5MUzdyWTQwYmFVaHJ4T3BPUTg5R3BqeWJhajRRa01PcjA?oc=5",
-   "source": "마켓인",
-   "published": "Sat, 28 Nov 2026 14:11:16 GMT"
-  },
-  {
-   "market": "kr",
-   "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5",
-   "source": "머니투데이",
-   "published": "Sat, 28 Nov 2026 08:09:05 GMT"
-  },
-  {
-   "market": "kr",
-   "title": "‘반토막 코스피’에 촛불든 투자자들… “증시 정상화 대책 마련해야”",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56bVpYdk1HcEVoeHVaaElaamFOVlZ3S19QNU9aZnFhOUYwVFFPSWtiSHpoaHpZS256ZDFRdHV6RmpSX0pXNEZzRXFlcFBqLXdEM0xJRVF0YmzSAVRBVV95cUxObjZJR2F3czdySnJsZWdpNlVsR2N6SFhRRUY2Um51Qi10MjVPOWViZExLaGZCdllRLU51QXVfdDhQdFkyZXJ5UGdfSGtSek9PU1RTVEg?oc=5",
-   "source": "세계일보",
-   "published": "Sat, 28 Nov 2026 11:28:22 GMT"
-  },
-  {
-   "market": "kr",
-   "title": "개미 투자자 10명 중 7명 물렸는데…\"그래도 코스피 상승\" 믿어",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GZTVtS25nUkttbkswOXBpRVBQd3hhSnJjTmJFYUFKSWVEYVhhRHNKUi1GN25rQkRucjNuVWgyTlJaU1RwZ3IwZ29uOTNsam5TcGpPMlFPei14RXdoLUU2OGRn?oc=5",
-   "source": "매일신문",
-   "published": "Sat, 28 Nov 2026 12:36:39 GMT"
+   "published": "Sun, 29 Nov 2026 22:47:15 GMT"
   }
  ],
  "analysis": {
@@ -3084,200 +3084,195 @@
    "crypto": [],
    "crypto_part": true
   },
-  "title": "AI·반도체 저가매수에 나스닥 2.31% 급반등",
-  "summary": "27일(현지시간) 미국 증시는 AI 투자 수익성 우려가 일부 누그러지고 낙폭이 컸던 반도체·AI 인프라주에 저가매수가 몰리면서 나스닥 종합이 2.31% 올랐다. 같은 시간 비트코인은 ETF 자금 유출과 금리 인상 경계 속에 주식과 따로 움직여 6만 달러 아래에서 극단적 공포 구간에 머물렀다.",
+  "title": "AI·반도체 저가매수에 나스닥 2.3% 반등",
+  "summary": "11월 27일(현지시간) 미국 증시는 낙폭이 컸던 AI·반도체주에 저가 매수세가 몰리며 나스닥 종합이 2.31% 올랐다. 다만 12월 금리 인상 기대와 AI 투자 수익성 우려는 그대로여서 반등의 지속 여부는 불확실하다. 비트코인은 주식 반등에도 거의 움직이지 않았고 공포탐욕지수는 극단적 공포 구간이다.",
   "parts": [
    {
     "market": "us",
-    "title": "추수감사절 후 AI·반도체 낙폭과대 반등",
-    "summary": "나스닥 종합은 2.31% 오른 24,129.50, 필라델피아 반도체지수는 4.69% 오르며 반등을 이끌었다. 다만 연휴 단축 거래로 거래량이 적었고, 금리 인상 우려와 AI 자금조달 부담은 그대로 남아 있다.",
+    "title": "AI·반도체 저가매수로 나스닥 급반등",
+    "summary": "나스닥 종합은 2.31% 오른 24,129.50, 나스닥 100은 2.61% 오른 26,726.39에 마감했다. 필라델피아 반도체지수가 4.69% 급등하며 반등을 이끌었고 VIX는 11.16% 떨어진 23.81을 기록했다.",
     "causes": [
      {
-      "title": "AI 투자 우려 완화·저가매수",
+      "title": "AI·반도체 낙폭과대 저가매수",
       "weight": "높음",
-      "detail": "연합뉴스 등은 AI 투자 수익성 우려가 완화되고 최근 많이 떨어진 기술주에 매수세가 들어와 3대 지수가 모두 올랐다고 보도했다. 이번 주 초에는 젠슨 황 엔비디아 CEO 복귀 소식으로 급등했다가 AI 수익성 논란이 다시 불거져 변동성이 컸다. 제이미 콕스 해리스파이낸셜그룹 매니징 파트너는 시장이 과매도 상태여서 반등이 불가피했다고 말했다. 나스닥 100은 2.61%, 기술 섹터(XLK)는 2.80% 올라 상승이 대형 기술주 전반에 퍼졌다."
+      "detail": "연합뉴스 등은 AI 투자 우려가 완화되며 3대 지수가 일제히 올랐다고 전했다. 로이터는 최근 주가 하락으로 밸류에이션 부담이 줄면서 저가 매수가 들어왔다고 분석했다. 마이크론 7.6%, 마벨 7.3%, 샌디스크 약 16%, 인텔 5.4% 등 AI 데이터센터용 메모리·네트워크 반도체가 급등했다. 이 흐름에서 필라델피아 반도체지수가 4.69% 올랐다."
      },
      {
-      "title": "메모리·AI 인프라주 주도",
-      "weight": "높음",
-      "detail": "마이크론은 7.34%, SK하이닉스 ADR은 7.38%, AMD는 4.89% 올랐고 샌디스크는 약 16% 급등했다. 반면 엔비디아는 0.8% 상승에 그쳐, 이번 반등은 GPU 대장주보다 최근 낙폭이 컸던 메모리·인프라 종목에 집중됐다. 이 영향으로 필라델피아 반도체지수가 하루 4.69% 올랐다. 다만 이 지수는 20일 고점 대비 약 14% 낮은 수준이어서 반등폭 대비 아직 회복 여지가 남아 있다."
-     },
-     {
-      "title": "수급: 거래 감소·레버리지 청산",
+      "title": "휴일 박스권 속 매도세 소진",
       "weight": "중간",
-      "detail": "증시는 추수감사절 휴장 다음 날 오후 1시에 조기 마감했고, 거래량이 줄어든 가운데 매도 압력이 잦아든 점이 반등에 영향을 준 것으로 분석됐다. 앤드루 슬리먼 모간스탠리 인베스트먼트 매니지먼트 포트폴리오 매니저는 단기 자금이 레버리지를 줄이며 기술주에서 빠져나갔다고 보았다. 그는 이 자금이 다시 상승세를 쫓아 매수에 나설 수 있어 다음 주에도 반등이 이어질 수 있다고 전망했다. VIX는 11.16% 내린 23.81로 심리가 다소 안정됐다."
+      "detail": "추수감사절 휴장 직후 블랙프라이데이 단축장(오후 1시 마감)이라 거래량이 적었다. UBS의 제리 파울러 전략가는 매도세가 소진되는 신호가 많고, 거래량이 적을 땐 소폭의 매수만으로도 주가가 크게 오를 수 있다고 설명했다. 시장에서는 얇은 거래량이 반등 폭을 키운 것으로 받아들였다."
      },
      {
-      "title": "금리 인상 우려는 여전",
+      "title": "앤트로픽 공모가 회복 등 심리 개선",
       "weight": "중간",
-      "detail": "10월 PCE 물가가 연준의 추가 금리 인상 전망에 힘을 실었고, 시장에는 12월 0.25%포인트 인상 가능성이 반영되고 있다. 10년물 금리는 8거래일 연속 내림세 끝에 7bp 오른 4.93% 안팎으로 마감했다. 시장에서는 위험자산 선호가 살아나며 채권 가격이 내린 것으로 받아들였다. 금리가 4.9%대에 올라서 있는 만큼 기술주 반등의 지속성에는 부담이 된다."
+      "detail": "상장 후 공모가(83달러) 아래로 내려갔던 앤트로픽이 약 11% 올라 91.9달러에 마감하며 공모가를 회복했다. 앤트로픽 부진은 AI 회의론의 상징처럼 거론돼 왔고, 시장에서는 이 반등을 AI 투자심리 회복 신호로 받아들였다. 한 주 동안 젠슨 황 엔비디아 CEO 복귀 소식에 급등했다가 수익성 우려로 급락하는 등 변동성이 극심했다."
+     },
+     {
+      "title": "금리 인상 기대 속 불안한 반등",
+      "weight": "중간",
+      "detail": "CME 페드워치 기준 12월 금리 인상 확률은 99%, 2027년 1월 추가 인상 확률은 64%로 반영됐다. 미 10년물 금리는 4.936%로 1.82% 올랐고, 시장은 다음 주 11월 고용지표에서 통화정책 단서를 찾을 것으로 전해졌다. AI 기업의 부채 조달과 설비투자 둔화 우려도 여전한 부담 요인으로 지적된다. 이 때문에 반등이 추세 전환인지는 확인이 필요하다."
      }
     ],
-    "reaction": "반도체(필라델피아 반도체 +4.69%)와 기술(XLK +2.80%), 임의소비재(XLY +2.11%), 커뮤니케이션(XLC +1.99%)이 강했다. 아마존 +3.96%, 메타 +3.13%, 테슬라 +5.22%, 브로드컴 +3.82%가 올랐고 엔비디아·애플·마이크로소프트는 0.6~0.8%대 상승에 그쳤다. 헬스케어(+0.28%)와 유틸리티(+0.28%) 등 방어 업종은 상대적으로 약했다. AI 개발사 앤트로픽은 약 11% 올라 공모가 83달러를 다시 넘었다.",
+    "reaction": "반도체가 가장 강했고 기술(XLK) +2.80%, 임의소비재(XLY) +2.11%, 커뮤니케이션(XLC) +1.99% 순이었다. 개별 종목으로는 테슬라 +5.22%, 아마존 +3.96%, 브로드컴 +3.82%, 메타 +3.13%가 올랐다. 반면 엔비디아는 +0.80%, 헬스케어(XLV)와 유틸리티(XLU)는 각각 +0.28%에 그쳐 반등이 AI·성장주에 집중됐다. 이날 S&P 500은 1.60%, 다우는 1.18% 올랐고, 보도에 따르면 S&P 500은 주간 5.6% 상승해 2025년 4월 이후 가장 큰 주간 상승폭을 기록했다.",
     "outlook": {
      "stance": "중립",
      "horizon": "1~2주",
-     "reason": "단기 과매도 반등과 이번 주 큰 주간 상승률은 긍정적이지만, 나스닥은 20일 이동평균선(약 24,610)과 20일 고점을 아직 회복하지 못했다. 12월 금리 인상 경계와 AI 자금조달 부담이 남아 있고, 이날은 단축 거래라 신뢰도가 낮다. 정상 거래가 재개되는 30일 이후 거래량이 붙는지가 관건이다.",
+     "reason": "반등 폭은 컸지만 나스닥 종합은 20일 이동평균선(24,609.76)보다 1.95% 낮고 20일 고점 대비 6.24% 아래다. 12월 금리 인상 기대, AI 투자 수익성과 자금조달 우려는 해소되지 않았다. 젠슨 황 청문회와 고용보고서가 방향을 가를 변수다.",
      "scenarios": [
       {
        "name": "기본",
-       "likelihood": "높음",
+       "likelihood": "중간",
        "direction": "flat",
-       "desc": "거래량이 돌아오며 20일선 부근에서 등락하는 박스권 흐름. 금리와 AI 수익성 논란에 따라 업종별로 엇갈린다."
+       "desc": "청문회와 지표를 확인하기 전까지 20일선 아래에서 오르내리는 등락장이 이어진다. 거래량이 정상화되면서 반등 폭이 일부 조정받을 수 있다."
       },
       {
        "name": "상방",
        "likelihood": "중간",
        "direction": "up",
-       "desc": "11월 고용보고서(12/4)와 물가 흐름이 금리 인상 부담을 덜어주고 메모리·AI 인프라주 매수세가 이어지면 20일선(약 24,610)을 넘어 20일 고점(25,736) 쪽을 시험할 수 있다."
+       "desc": "12월 3일 젠슨 황 청문회가 추가 위법 사실 없이 끝나고 고용지표가 완만히 둔화하면 시장의 초점이 AI 설비투자와 실적으로 돌아가 20일선(24,600선) 회복을 시도할 수 있다."
       },
       {
        "name": "하방",
        "likelihood": "중간",
        "direction": "down",
-       "desc": "고용·물가 호조로 10년물 금리가 더 오르거나 AI 자금조달 우려가 재부각되면 단기 반등분이 되돌려지며 5일선(약 23,630)과 20일 저점(22,618) 부근을 다시 볼 수 있다."
+       "desc": "청문회에서 새로운 쟁점이 나오거나 고용이 견조해 금리 인상 경계가 커지면 국채금리 상승과 AI 수익성 우려가 겹쳐 반등분을 반납할 수 있다."
       }
      ],
      "levels": [
-      "나스닥 종합 20일선 약 24,610",
-      "나스닥 종합 20일 고점 25,737 / 저점 22,618",
-      "필라델피아 반도체 20일선 약 9,733"
+      "나스닥 종합 24,610(20일선)",
+      "나스닥 종합 22,618(20일 저점)",
+      "나스닥 100 27,273(20일선)"
      ]
     }
    },
    {
     "market": "crypto",
-    "title": "주식 반등에도 비트코인 약세 지속",
-    "summary": "비트코인은 약 59,161달러로 1.18% 내려 미국 증시 반등에 동행하지 못했다. 공포·탐욕지수는 10(전일 12)으로 극단적 공포가 이어졌다.",
+    "title": "주식 반등에도 비트코인은 보합권",
+    "summary": "비트코인은 5만9천 달러대(59,237달러)에서 0.14% 내리는 데 그쳐 나스닥 반등에 동조하지 않았다. 공포탐욕지수는 11로 극단적 공포이고 김치 프리미엄은 1.86%였다.",
     "causes": [
      {
-      "title": "현물 ETF 자금 유출",
+      "title": "극단적 공포·ETF 자금 유출",
       "weight": "높음",
-      "detail": "11월 미국 비트코인 현물 ETF에서 47억1000만 달러가 순유출돼 월간 기준 역대 최대로 집계됐다. 유안타증권 연구원은 단기적으로 수요 이탈에 따른 약세로 보았다. 주식은 AI 저가매수로 올랐지만, 코인에는 이런 수급 공백이 먼저 작용한 것으로 풀이된다."
+      "detail": "공포·탐욕지수는 이번 주 8~11 사이의 극단적 공포 구간에 머물렀고, 27일 보도에서는 미국 현물 비트코인 ETF가 11월 25일까지 약 53억9천만 달러 순유출됐다. 이에 따라 주식 반등만으로는 매수세가 붙지 않은 것으로 풀이된다. 다만 지수만으로 저점을 확인할 수는 없다는 분석도 있다."
      },
      {
-      "title": "옵션 만기·숏스퀴즈 되돌림",
+      "title": "고래 분산·얇은 현물 시장",
       "weight": "중간",
-      "detail": "27일 비트코인은 장중 6만2125달러까지 올랐으나 데리빗에서 약 70억 달러 규모 옵션이 만기를 맞으며 5만8719달러까지 밀렸다. 한 시장 분석가는 앞선 반등을 신규 자금 유입이 아닌 숏 포지션 강제 청산에 따른 것으로 해석했다. 온체인 지표에서도 SOPR이 1을 밑돌아 손절 매도가 우위인 것으로 나타났다."
-     },
-     {
-      "title": "금리 인상 경계와 심리 위축",
-      "weight": "중간",
-      "detail": "시장은 12월 연준 금리 인상 가능성을 반영하고 있고, 국채금리가 4.9%대로 올라 이자가 없는 자산의 상대 매력이 떨어졌다는 해석이 나온다. 이날 기준 공포·탐욕지수는 10으로 극단적 공포 구간이다. 한국 시세는 약 8,046만 원(-0.97%)이며 김치 프리미엄은 약 1.95%로 과열 신호는 없다."
+      "detail": "샌티먼트에 따르면 1~10만 BTC 보유 주소는 11월에 순 2만 BTC를 팔아 매집에서 분산으로 돌아섰다. 크립토퀀트 분석에서는 바이낸스 비트코인 선물 거래량이 현물보다 훨씬 큰 것으로 나타났다. 시장에서는 이 구조가 반등 탄력을 제한하는 것으로 받아들였다."
      }
     ],
-    "reaction": "이더리움(-1.08%), 리플(-1.04%), 솔라나(-1.57%), 도지코인(-1.97%), 체인링크(-2.33%) 등 대부분 알트코인이 비트코인과 비슷하거나 더 크게 내렸다. 일부 알트코인(하이퍼리퀴드·지캐시)은 강세를 보이며 차별화됐다. 국내 원화 시세 하락폭은 달러 기준보다 다소 작았다.",
+    "reaction": "알트코인은 이더리움 -0.75%, 리플 -1.18%, 솔라나 -0.28%, 에이다 -2.75%, 아발란체 -2.63%로 비트코인보다 약했다. 원화 기준 비트코인은 8,043만 원으로 0.45% 내렸고 코인별 김치 프리미엄은 대체로 1.7~2.3% 수준이다.",
     "outlook": {
      "stance": "중립",
      "horizon": "1~2주",
-     "reason": "ETF 유출과 극단적 공포가 이어지고 있어 반등 신뢰도는 낮다. 반면 심리가 극단적으로 위축된 구간이어서 단기 기술적 반등 여지도 있다. 주식과의 동조화가 약해진 만큼 금리와 ETF 자금 흐름이 더 중요한 변수다.",
+     "reason": "극단적 공포와 ETF 순유출이 이어지는 가운데 12월 금리 인상 기대가 위험자산에 부담이다. 반면 주식시장 안정이 이어지면 심리 개선 여지는 있다.",
      "scenarios": [
       {
        "name": "기본",
        "likelihood": "높음",
        "direction": "flat",
-       "desc": "6만 달러 안팎에서 등락하며 ETF 자금 흐름을 확인하는 흐름."
+       "desc": "6만 달러 안팎의 좁은 범위에서 주식시장과 고용지표를 확인하며 횡보한다."
       },
       {
        "name": "상방",
        "likelihood": "낮음",
        "direction": "up",
-       "desc": "ETF가 순유입으로 돌아서고 금리 부담이 완화되면 6만 달러를 회복하며 숏 청산이 이어질 수 있다."
+       "desc": "나스닥 반등이 이어지고 ETF 자금이 순유입으로 돌아서면 공포 심리가 완화되며 반등을 시도할 수 있다."
       },
       {
        "name": "하방",
        "likelihood": "중간",
        "direction": "down",
-       "desc": "ETF 유출이 계속되고 금리 인상 경계가 커지면 최근 거론된 5만5000달러 부근 지지선을 다시 시험할 수 있다."
+       "desc": "고용 호조로 금리 인상 경계가 커지거나 주식시장이 다시 흔들리면 ETF 유출과 고래 분산이 겹쳐 저점을 다시 시험할 수 있다."
       }
      ],
      "levels": [
-      "비트코인 6만 달러(심리적 저항·지지)",
-      "비트코인 5만5000달러 부근(최근 저점)"
+      "비트코인 6만 달러(심리적 기준선)",
+      "비트코인 5만9천 달러대(현재 수준)"
      ]
     }
    }
   ],
-  "link": "미국 증시의 마이크론·SK하이닉스 ADR 급등은 한국 반도체 대형주와 AI 밸류체인 투자심리에 우호적인 재료로 거론된다. 다만 미국 금리 상승과 한국은행의 기준금리 인상(3.25%) 여파가 환율·채권시장에 반영되는 과정이어서, 반도체 반등과 긴축 변수가 맞서는 흐름이 될 수 있다.",
-  "history": "이번 주 다우지수와 S&P500은 각각 2022년 10월, 지난해 4월 이후 최대 주간 상승률을 기록했고 나스닥도 지난 4월 이후 최대 주간 상승률을 냈다. 다만 이번 반등만으로 11월 하락분을 모두 만회하지는 못했다.",
+  "link": "미국 증시의 AI·반도체 반등은 SK하이닉스 ADR 상승(+7.38%)과 함께 한국 증시의 반도체 투자심리에 영향을 줄 수 있다. 미 10년물 금리와 12월 금리 인상 기대는 달러와 원화 환율, 위험자산 선호를 통해 한국 증시와 코인 시장에도 전달된다.",
+  "history": "이번 주 S&P 500은 보도 기준 주간 5.6% 올라 2025년 4월 이후 가장 큰 상승폭을 기록했고, 나스닥은 6% 넘게 올랐다. 지난 4월 관세 충격 이후의 반등과 비교하는 보도도 있으나, 이번에는 금리 인상 기대와 AI 수익성 우려가 남아 있어 이후 흐름은 확인이 필요하다.",
   "watch": [
-   "11/30 정상 거래 재개 후 거래량 회복과 기술주 매수세 유지 여부",
-   "12/2 ISM 제조업 PMI(11월, 한국시간 00:00)",
-   "12/4 ISM 서비스업 PMI(11월)와 22:30 11월 고용보고서(12월 FOMC 전 마지막 고용지표)",
-   "미국 10년물 금리 4.9%대 안착 여부와 12월 FOMC 금리 인상 기대, 비트코인 현물 ETF 자금 흐름"
+   "12월 1일(현지시간) ISM 제조업 PMI(11월)와 JOLTs 발표",
+   "12월 1일 하원 비공개 면담, 12월 3일 상원 은행위원회 청문회에 젠슨 황 CEO 출석",
+   "12월 4일 밤 미국 11월 고용보고서(12월 FOMC 직전 마지막 고용지표)",
+   "미 10년물 금리 5% 안착 여부와 12월 금리 인상 확률(현재 99%)"
   ],
   "sources": [
    {
-    "title": "뉴욕증시, 반도체주 강세에 3대 지수 상승…나스닥 2.31%↑ (EBN)",
-    "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733293"
+    "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3%↑(종합)",
+    "url": "https://www.koreatimes.com/article/11633097"
    },
    {
-    "title": "AI주 반등에 나스닥 2.31%…다우 4년 만에 최대 주간 상승 [뉴욕마감] (MTN)",
-    "url": "https://news.mtn.co.kr/article/2026112804042189215"
+    "title": "美 증시, AI·반도체주 저가 매수에 반등…마이크론·마벨 7%대 급등",
+    "url": "https://ddaily.co.kr/page/view/2026112806262514799"
    },
    {
-    "title": "[뉴욕증시]AI 저가 매수에 나스닥 2.31% 상승 (네이트뉴스)",
-    "url": "https://m.news.nate.com/view/20261128n02884"
+    "title": "뉴욕증시 동반 상승…샌디스크 16% 급등",
+    "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55296"
    },
    {
-    "title": "[지난밤 뉴욕에선] AI 저가 매수에 나스닥 2.31% 상승 (스트레이트뉴스)",
-    "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316443"
+    "title": "Bargain Buying Floods Into AI Stocks as Nasdaq Surges 2.3%",
+    "url": "https://en.bloomingbit.io/feed/news/125416"
    },
    {
-    "title": "뉴욕증시, 블프 저가매수에 일제히 반등…나스닥 2.31%·필라델피아 반도체 4.69% 급등 (메가경제)",
-    "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065572874083005"
+    "title": "달러화 뉴욕장 반등…AI 주식 회복에도 강세 유지",
+    "url": "https://g-enews.com/article/Global-Biz/2026/11/2026112818234090889a1f309431_1"
    },
    {
-    "title": "미국증시, AI 우려 완화에 급등…SK하이닉스·마이크론 강세 (톱스타뉴스)",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288187"
+    "title": "[뉴욕증시 주간전망] 젠슨 황 청문회부터 오픈AI 상장 딜레마까지…고용·소비 향방 촉각",
+    "url": "https://www.g-enews.com/article/Securities/2026/11/202611300653231127e250e8e188_1"
    },
    {
-    "title": "뉴욕증시 AI·반도체 급반등에 3대 지수 일제히 상승 (국제뉴스)",
-    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765945"
+    "title": "[주간증시전망] 4900선 되찾은 코스피?젠슨 황 청문회·증안펀드가 분수령",
+    "url": "https://m.news.nate.com/view/20261129n05195"
    },
    {
-    "title": "[뉴욕 코인시황] 증시 상승에도 디지털자산 하락 (블록미디어)",
-    "url": "https://www.blockmedia.co.kr/archives/1171620"
+    "title": "비트코인 고래 12만 1,117BTC 매집했지만…샌티먼트는 11월 2만BTC 순매도 포착",
+    "url": "https://www.wikitree.co.kr/articles/1178814"
    }
   ],
-  "origin": "2026-11-28-morning"
+  "origin": "2026-11-30-morning"
  },
  "analysis_ref": null,
  "focus": "us",
  "market_date": "2026-11-27",
  "drivers": [
-  "AI 투자 우려가 완화되면서 필라델피아 반도체 지수가 4.69% 급등해 기술 섹터(XLK, +2.8%)를 끌어올렸다.",
-  "테슬라(+5.22%), 아마존(+3.96%), 브로드컴(+3.82%), 메타(+3.13%) 등 대형 기술주가 강세를 보이며 지수 상승을 주도했다.",
-  "미국채 10년물 금리가 1.82% 오른 4.936%로 부담 요인이었지만, 지수 상승과 VIX 하락(-11.16%)으로 위험회피 심리는 완화됐다."
+  "필라델피아 반도체 지수 4.69% 급등과 엔비디아·브로드컴 등 AI 관련주 상승이 지수 반등을 이끌었다.",
+  "앤트로픽 공모가 회복 소식과 AI 관련 저가 매수세가 나스닥 상승을 뒷받침했다는 보도가 나왔다.",
+  "VIX가 11% 넘게 하락하면서 단기 공포가 완화된 점이 위험자산 선호를 키웠다."
  ],
  "outlook": {
   "stance": "중립",
   "horizon": "다음 거래일~1주",
-  "reason": "나스닥 종합은 5일 이동평균(23,631) 위에서 반등했지만 20일 이동평균(24,610) 아래에 머물고 있어 추세 회복은 확인되지 않았다. 필라델피아 반도체 지수가 20일 고점 대비 14% 이상 낮아 반도체 업황에 대한 불확실성이 남아 있다. 12월 초 ISM 지표와 11월 고용보고서가 연이어 예정돼 있어 방향성은 이들 발표 결과에 달려 있다.",
+  "reason": "나스닥 종합은 5일선(23,631)을 웃돌며 단기 반등 흐름이지만 20일선 아래에 머물러 추세 전환은 확인되지 않았다. 필라델피아 반도체 지수도 20일선보다 5.61% 낮은 상태다. 12월 초 ISM 지표와 12/4 고용보고서가 방향을 가를 변수다.",
   "scenarios": [
    {
     "name": "기본",
-    "likelihood": "높음",
+    "likelihood": "중간",
     "direction": "flat",
-    "desc": "AI 관련 우려가 재부각되지 않는 가운데 지표 발표를 기다리며 20일 이동평균 부근에서 등락하는 흐름이 예상된다."
+    "desc": "지표가 예상 범위에 머물면 나스닥이 20일선 부근에서 등락을 반복하는 흐름이 예상된다."
    },
    {
     "name": "상방",
-    "likelihood": "중간",
+    "likelihood": "낮음",
     "direction": "up",
-    "desc": "ISM 지표와 고용보고서가 경기 연착륙을 확인하고 반도체 반등이 이어지면 나스닥 종합이 20일 이동평균 24,610선을 회복할 수 있다."
+    "desc": "고용과 ISM 지표가 경기 연착륙을 확인해 주면 반도체 반등이 이어지며 나스닥이 20일선을 회복할 수 있다."
    },
    {
     "name": "하방",
     "likelihood": "중간",
     "direction": "down",
-    "desc": "금리 상승이 이어지거나 AI 투자 우려가 재발해 나스닥 종합이 5일 이동평균 23,631선을 下회하면 20일 저점 22,618선을 재확인할 수 있다."
+    "desc": "고용이 강하게 나와 금리 상승 압력이 커지고 미국채 10년물 금리가 오르면 기술주 중심으로 재조정될 수 있다."
    }
   ],
   "levels": [
-   "나스닥 종합 20일 이동평균 24,610선 (상방 기준선)",
-   "나스닥 종합 5일 이동평균 23,631선 (단기 지지 여부 확인선)",
-   "나스닥 종합 20일 저점 22,618선 (하방 지지선)"
+   "나스닥 종합 20일 이동평균 24,610선",
+   "나스닥 종합 5일 이동평균 23,631선",
+   "나스닥 종합 20일 고점 25,737선"
   ]
  }
 }
