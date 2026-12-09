@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-09T17:51+09:00",
- "date": "2026-12-09",
- "session": "afternoon",
- "key": "2026-12-09-afternoon",
+ "generated_at": "2026-12-10T08:16+09:00",
+ "date": "2026-12-10",
+ "session": "morning",
+ "key": "2026-12-10-morning",
  "intraday": null,
  "sample": false,
- "headline": "코스피 1.27% 하락 마감…반도체 약세에 FOMC 경계감",
+ "headline": "미국 증시 혼조 마감…막판 반도체 매수에 나스닥 상승",
  "commentary": {
-  "us": "",
-  "kr": "코스피는 5,260.88로 전 거래일 대비 1.27% 하락해 마감했다. 외국인과 기관이 동반 매도에 나서며 지수를 끌어내렸고, 코스닥도 0.67% 내린 724.63으로 마감했다. 삼성전자(-2.46%)와 SK하이닉스(-3.23%)가 약세를 주도하며 반도체 업종이 2.32% 떨어졌다. 반면 삼성바이오로직스(+4.84%), 자동차(+3.05%) 등은 상승해 업종별 차별화가 나타났다.",
-  "macro": "원/달러 환율은 1,319.28원으로 0.58% 올랐다. 미국채 10년물 금리는 5.004%(12월 8일 기준), 3개월물은 4.247%로 집계됐다. WTI는 배럴당 82.77달러로 0.58% 상승했고, 금은 3,796.6달러로 보합권에 머물렀다.",
-  "crypto": "비트코인은 48,456.84달러로 2.45% 올랐고, 원화 환산가는 6,523만원 수준이다. 김치 프리미엄은 약 2.04%로 집계됐다. 이더리움(+1.01%), 솔라나(+1.27%) 등 주요 알트코인도 오름세를 보였다. 공포탐욕지수는 5로 극단적 공포 구간이며, 이날 국내 주식시장 하락과 코인 상승이 동시에 나타나 두 시장의 동조성은 뚜렷하지 않았다."
+  "us": "미국 증시는 혼조 마감했다. 나스닥 종합은 0.16% 오른 24,063.38, 나스닥 100은 0.60% 상승했고, S&P 500은 0.01%, 다우는 0.01% 하락했다. 연준의 매파적 해석에 장중 출렁였으나, 막판 필라델피아 반도체 지수가 3.29% 오르며 낙폭을 만회했다. 다만 나스닥 종합은 20일 고점 대비 5.51% 낮은 수준이다.",
+  "kr": "",
+  "macro": "미국 10년물 금리는 4.937%로 전일보다 0.067%p 내렸다. 원/달러 환율은 1,317.67원으로 0.45% 올랐고, 금은 3,853.10달러로 1.47% 상승했다. WTI는 82.32달러로 보합권이었고, 달러 인덱스는 104.579로 0.15% 하락했다.",
+  "crypto": "비트코인은 6.45% 오른 50,349.71달러, 원화 환산 약 6,788만 원으로 김치 프리미엄은 2.32% 수준이다. 이더리움(5.56%), 솔라나(4.06%) 등 주요 코인이 동반 상승했다. 공포탐욕지수는 5로 극단적 공포 구간이며 전일 7에서 낮아졌다. 코인 상승은 반도체 강세와 같은 방향이었으나, 이번 데이터만으로 주식시장과의 연동을 단정하기는 어렵다."
  },
  "crypto": {
   "coins": [
    {
     "symbol": "BTC",
     "name": "비트코인",
-    "price": 48456.8398,
-    "change": 1159.3203,
-    "pct": 2.45,
+    "price": 50349.7109,
+    "change": 3052.1914,
+    "pct": 6.45,
     "date": "2026-12-09",
     "spark": [
      58798.9805,
@@ -41,18 +41,18 @@
      46408.9492,
      47403.4336,
      47297.5195,
-     48456.8398
+     50349.7109
     ],
-    "krw": 65230000.0,
-    "krw_pct": 2.26,
-    "premium": 2.04
+    "krw": 67884000.0,
+    "krw_pct": 6.42,
+    "premium": 2.32
    },
    {
     "symbol": "ETH",
     "name": "이더리움",
-    "price": 1443.2,
-    "change": 14.3685,
-    "pct": 1.01,
+    "price": 1508.3199,
+    "change": 79.4885,
+    "pct": 5.56,
     "date": "2026-12-09",
     "spark": [
      1619.4321,
@@ -74,18 +74,18 @@
      1431.2723,
      1442.1001,
      1428.8314,
-     1443.2
+     1508.3199
     ],
-    "krw": 1945000.0,
-    "krw_pct": 0.88,
-    "premium": 2.15
+    "krw": 2033000.0,
+    "krw_pct": 5.45,
+    "premium": 2.29
    },
    {
     "symbol": "XRP",
     "name": "엑스알피(리플)",
-    "price": 0.7995,
-    "change": 0.0106,
-    "pct": 1.34,
+    "price": 0.8135,
+    "change": 0.0246,
+    "pct": 3.11,
     "date": "2026-12-09",
     "spark": [
      0.9097,
@@ -107,18 +107,18 @@
      0.7701,
      0.7879,
      0.7889,
-     0.7995
+     0.8135
     ],
-    "krw": 1076.0,
-    "krw_pct": 1.13,
-    "premium": 2.01
+    "krw": 1096.0,
+    "krw_pct": 3.01,
+    "premium": 2.25
    },
    {
     "symbol": "BNB",
     "name": "바이낸스코인",
-    "price": 450.33,
-    "change": 4.3107,
-    "pct": 0.97,
+    "price": 456.6,
+    "change": 10.5807,
+    "pct": 2.37,
     "date": "2026-12-09",
     "spark": [
      539.003,
@@ -140,16 +140,16 @@
      458.6797,
      450.5751,
      446.0193,
-     450.33
+     456.6
     ],
-    "krw_est": 594111
+    "krw_est": 601648
    },
    {
     "symbol": "SOL",
     "name": "솔라나",
-    "price": 60.41,
-    "change": 0.7597,
-    "pct": 1.27,
+    "price": 62.07,
+    "change": 2.4197,
+    "pct": 4.06,
     "date": "2026-12-09",
     "spark": [
      68.7475,
@@ -171,18 +171,18 @@
      61.2493,
      59.2481,
      59.6503,
-     60.41
+     62.07
     ],
-    "krw": 81400.0,
-    "krw_pct": 1.12,
-    "premium": 2.14
+    "krw": 83700.0,
+    "krw_pct": 3.98,
+    "premium": 2.34
    },
    {
     "symbol": "DOGE",
     "name": "도지코인",
-    "price": 0.0488,
-    "change": 0.0003,
-    "pct": 0.58,
+    "price": 0.0492,
+    "change": 0.0007,
+    "pct": 1.38,
     "date": "2026-12-09",
     "spark": [
      0.0543,
@@ -204,18 +204,18 @@
      0.0491,
      0.0486,
      0.0485,
-     0.0488
+     0.0492
     ],
-    "krw": 65.8,
-    "krw_pct": 0.61,
-    "premium": 2.2
+    "krw": 66.3,
+    "krw_pct": 1.38,
+    "premium": 2.27
    },
    {
     "symbol": "TRX",
     "name": "트론",
-    "price": 0.2695,
-    "change": 0.0004,
-    "pct": 0.15,
+    "price": 0.2713,
+    "change": 0.0022,
+    "pct": 0.8,
     "date": "2026-12-09",
     "spark": [
      0.3016,
@@ -237,18 +237,18 @@
      0.2639,
      0.2658,
      0.2691,
-     0.2695
+     0.2713
     ],
-    "krw": 364.0,
-    "krw_pct": 0,
-    "premium": 2.38
+    "krw": 365.0,
+    "krw_pct": 0.27,
+    "premium": 2.1
    },
    {
     "symbol": "ADA",
     "name": "에이다",
-    "price": 0.1289,
-    "change": 0.0013,
-    "pct": 1.02,
+    "price": 0.1299,
+    "change": 0.0023,
+    "pct": 1.82,
     "date": "2026-12-09",
     "spark": [
      0.1429,
@@ -270,18 +270,18 @@
      0.129,
      0.1293,
      0.1276,
-     0.1289
+     0.1299
     ],
-    "krw": 174.0,
-    "krw_pct": 0.58,
-    "premium": 2.32
+    "krw": 175.0,
+    "krw_pct": 1.16,
+    "premium": 2.24
    },
    {
     "symbol": "LINK",
     "name": "체인링크",
-    "price": 7.29,
-    "change": 0.0211,
-    "pct": 0.29,
+    "price": 7.52,
+    "change": 0.2511,
+    "pct": 3.46,
     "date": "2026-12-09",
     "spark": [
      8.5309,
@@ -303,18 +303,18 @@
      7.5537,
      7.425,
      7.2689,
-     7.29
+     7.52
     ],
-    "krw": 9815.0,
-    "krw_pct": 0.05,
-    "premium": 2.05
+    "krw": 10120.0,
+    "krw_pct": 3.16,
+    "premium": 2.13
    },
    {
     "symbol": "AVAX",
     "name": "아발란체",
-    "price": 5.707,
-    "change": 0.0251,
-    "pct": 0.44,
+    "price": 5.753,
+    "change": 0.0711,
+    "pct": 1.25,
     "date": "2026-12-09",
     "spark": [
      6.5106,
@@ -336,11 +336,11 @@
      5.6759,
      5.5809,
      5.6819,
-     5.707
+     5.753
     ],
-    "krw": 7680.0,
-    "krw_pct": 0.33,
-    "premium": 2.0
+    "krw": 7755.0,
+    "krw_pct": 1.31,
+    "premium": 2.3
    }
   ],
   "fng": {
@@ -348,19 +348,18 @@
    "label": "극단적 공포",
    "prev": 7
   },
-  "usdkrw": 1319.28
+  "usdkrw": 1317.67
  },
  "etfs": {
   "us": [
    {
     "symbol": "VOO",
     "name": "뱅가드 S&P 500",
-    "price": 665.88,
-    "change": 2.99,
-    "pct": 0.45,
-    "date": "2026-12-08",
+    "price": 666.08,
+    "change": 0.2,
+    "pct": 0.03,
+    "date": "2026-12-09",
     "spark": [
-     689.5,
      698.35,
      696.0,
      693.38,
@@ -379,19 +378,19 @@
      679.48,
      669.37,
      662.89,
-     665.88
+     665.88,
+     666.08
     ],
     "desc": "S&P 500 (대형주)"
    },
    {
     "symbol": "QQQ",
     "name": "인베스코 QQQ",
-    "price": 649.73,
-    "change": 5.57,
-    "pct": 0.86,
-    "date": "2026-12-08",
+    "price": 653.69,
+    "change": 3.96,
+    "pct": 0.61,
+    "date": "2026-12-09",
     "spark": [
-     674.76,
      690.38,
      688.17,
      679.89,
@@ -410,19 +409,19 @@
      672.16,
      654.41,
      644.16,
-     649.73
+     649.73,
+     653.69
     ],
     "desc": "나스닥 100 (기술주)"
    },
    {
     "symbol": "DIA",
     "name": "SPDR 다우존스",
-    "price": 507.52,
-    "change": 3.1,
-    "pct": 0.61,
-    "date": "2026-12-08",
+    "price": 507.6,
+    "change": 0.08,
+    "pct": 0.02,
+    "date": "2026-12-09",
     "spark": [
-     521.73,
      524.44,
      522.47,
      523.15,
@@ -441,19 +440,19 @@
      511.73,
      507.56,
      504.42,
-     507.52
+     507.52,
+     507.6
     ],
     "desc": "다우존스 30 (우량주)"
    },
    {
     "symbol": "IWM",
     "name": "아이셰어즈 러셀 2000",
-    "price": 270.49,
-    "change": -0.95,
-    "pct": -0.35,
-    "date": "2026-12-08",
+    "price": 272.44,
+    "change": 1.95,
+    "pct": 0.72,
+    "date": "2026-12-09",
     "spark": [
-     280.58,
      283.09,
      278.44,
      277.54,
@@ -472,19 +471,19 @@
      276.71,
      275.8,
      271.44,
-     270.49
+     270.49,
+     272.44
     ],
     "desc": "러셀 2000 (소형주)"
    },
    {
     "symbol": "SCHD",
     "name": "슈왑 미국 배당",
-    "price": 35.57,
-    "change": 0.1,
-    "pct": 0.28,
-    "date": "2026-12-08",
+    "price": 35.18,
+    "change": -0.39,
+    "pct": -1.1,
+    "date": "2026-12-09",
     "spark": [
-     35.83,
      36.02,
      35.93,
      36.12,
@@ -503,19 +502,19 @@
      35.59,
      35.71,
      35.47,
-     35.57
+     35.57,
+     35.18
     ],
     "desc": "배당 성장주"
    },
    {
     "symbol": "SOXX",
     "name": "아이셰어즈 반도체",
-    "price": 130.95,
-    "change": -0.91,
-    "pct": -0.69,
-    "date": "2026-12-08",
+    "price": 135.55,
+    "change": 4.6,
+    "pct": 3.51,
+    "date": "2026-12-09",
     "spark": [
-     146.59,
      155.4,
      154.99,
      149.3,
@@ -534,19 +533,19 @@
      147.3,
      137.6,
      131.86,
-     130.95
+     130.95,
+     135.55
     ],
     "desc": "반도체"
    },
    {
     "symbol": "JEPI",
     "name": "JP모건 프리미엄 인컴",
-    "price": 56.4,
-    "change": 0.09,
-    "pct": 0.16,
-    "date": "2026-12-08",
+    "price": 56.48,
+    "change": 0.08,
+    "pct": 0.14,
+    "date": "2026-12-09",
     "spark": [
-     57.66,
      58.21,
      58.04,
      57.96,
@@ -565,19 +564,19 @@
      57.14,
      56.76,
      56.31,
-     56.4
+     56.4,
+     56.48
     ],
     "desc": "커버드콜 (월배당)"
    },
    {
     "symbol": "TLT",
     "name": "아이셰어즈 미국 장기채",
-    "price": 80.38,
-    "change": -0.25,
-    "pct": -0.31,
-    "date": "2026-12-08",
+    "price": 81.07,
+    "change": 0.69,
+    "pct": 0.86,
+    "date": "2026-12-09",
     "spark": [
-     80.88,
      80.92,
      79.72,
      79.38,
@@ -596,19 +595,19 @@
      79.87,
      80.51,
      80.63,
-     80.38
+     80.38,
+     81.07
     ],
     "desc": "미국 20년+ 국채"
    },
    {
     "symbol": "GLD",
     "name": "SPDR 금",
-    "price": 344.61,
-    "change": -1.77,
-    "pct": -0.51,
-    "date": "2026-12-08",
+    "price": 352.71,
+    "change": 8.1,
+    "pct": 2.35,
+    "date": "2026-12-09",
     "spark": [
-     369.36,
      365.17,
      354.89,
      355.45,
@@ -627,19 +626,19 @@
      342.82,
      346.91,
      346.38,
-     344.61
+     344.61,
+     352.71
     ],
     "desc": "금"
    },
    {
     "symbol": "IBIT",
     "name": "아이셰어즈 비트코인",
-    "price": 26.85,
-    "change": -0.11,
-    "pct": -0.41,
-    "date": "2026-12-08",
+    "price": 28.37,
+    "change": 1.52,
+    "pct": 5.66,
+    "date": "2026-12-09",
     "spark": [
-     41.68,
      42.24,
      40.36,
      38.94,
@@ -658,7 +657,8 @@
      29.67,
      27.55,
      26.96,
-     26.85
+     26.85,
+     28.37
     ],
     "desc": "비트코인 현물"
    }
@@ -977,27 +977,26 @@
   ]
  },
  "watch": [
-  "12월 10일 선물옵션 동시만기일(쿼드러플 위칭) 전후 프로그램 매매와 변동성 확대 여부. 거래소 공시로 재확인이 필요하다",
-  "FOMC 결과와 관련 뉴스에 따른 외국인 수급 방향. 이날 외국인과 기관이 동반 매도했다",
-  "SK하이닉스와 삼성전자의 반도체 업종 흐름. 코스피 20일 이동평균 5,112선 지지 여부"
+  "12/10 22:30 11월 소비자물가지수(CPI) 발표: 연준 긴축 기조에 대한 재확인 여부",
+  "12/15 22:30 11월 생산자물가지수(PPI), 12/16 22:30 11월 소매판매 발표",
+  "나스닥 종합 20일 이동평균 24,305선 회복 여부와 필라델피아 반도체 강세 지속 여부"
  ],
  "tags": [
+  "연준",
   "반도체",
-  "외국인 수급",
-  "FOMC",
-  "환율",
-  "코스피"
+  "금리",
+  "물가",
+  "암호화폐"
  ],
  "indices": [
   {
    "symbol": "^IXIC",
    "name": "나스닥 종합",
-   "price": 24026.1094,
-   "change": 200.0703,
-   "pct": 0.84,
-   "date": "2026-12-08",
+   "price": 24063.3828,
+   "change": 37.2734,
+   "pct": 0.16,
+   "date": "2026-12-09",
    "spark": [
-    25065.8691,
     25466.1895,
     25366.0898,
     25136.2695,
@@ -1016,18 +1015,18 @@
     24773.0195,
     24186.7793,
     23826.0391,
-    24026.1094
+    24026.1094,
+    24063.3828
    ]
   },
   {
    "symbol": "^NDX",
    "name": "나스닥 100",
-   "price": 26691.3809,
-   "change": 237.2012,
-   "pct": 0.9,
-   "date": "2026-12-08",
+   "price": 26852.4395,
+   "change": 161.0586,
+   "pct": 0.6,
+   "date": "2026-12-09",
    "spark": [
-    27740.7891,
     28374.25,
     28289.1895,
     27943.7402,
@@ -1046,18 +1045,18 @@
     27610.9902,
     26895.3906,
     26454.1797,
-    26691.3809
+    26691.3809,
+    26852.4395
    ]
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7257.0801,
-   "change": 34.54,
-   "pct": 0.48,
-   "date": "2026-12-08",
+   "price": 7258.0698,
+   "change": 0.9897,
+   "pct": 0.01,
+   "date": "2026-12-09",
    "spark": [
-    7520.9302,
     7619.3799,
     7592.3999,
     7561.6699,
@@ -1076,18 +1075,18 @@
     7405.98,
     7297.0698,
     7222.54,
-    7257.0801
+    7257.0801,
+    7258.0698
    ]
   },
   {
    "symbol": "^DJI",
    "name": "다우존스",
-   "price": 50738.8008,
-   "change": 318.1914,
-   "pct": 0.63,
-   "date": "2026-12-08",
+   "price": 50735.1719,
+   "change": -3.6289,
+   "pct": -0.01,
+   "date": "2026-12-09",
    "spark": [
-    52231.8906,
     52486.4883,
     52297.0898,
     52347.5508,
@@ -1106,18 +1105,18 @@
     51156.8711,
     50760.7891,
     50420.6094,
-    50738.8008
+    50738.8008,
+    50735.1719
    ]
   },
   {
    "symbol": "^SOX",
    "name": "필라델피아 반도체",
-   "price": 8933.8203,
-   "change": -58.0293,
-   "pct": -0.65,
-   "date": "2026-12-08",
+   "price": 9228.1445,
+   "change": 294.3242,
+   "pct": 3.29,
+   "date": "2026-12-09",
    "spark": [
-    9998.3301,
     10564.1104,
     10506.6699,
     10146.3203,
@@ -1136,15 +1135,16 @@
     10002.29,
     9362.4805,
     8991.8496,
-    8933.8203
+    8933.8203,
+    9228.1445
    ]
   },
   {
    "symbol": "^VIX",
    "name": "VIX 변동성",
-   "price": 22.69,
-   "change": 0.86,
-   "pct": 3.94,
+   "price": 20.73,
+   "change": -1.1,
+   "pct": -5.04,
    "date": "2026-12-09",
    "spark": [
     18.7,
@@ -1166,37 +1166,37 @@
     21.67,
     23.26,
     21.83,
-    22.69
+    20.73
    ]
   },
   {
    "symbol": "^KS11",
    "name": "코스피",
-   "price": 5260.8799,
-   "change": -67.5303,
+   "price": 5260.88,
+   "change": -67.53,
    "pct": -1.27,
    "date": "2026-12-09",
    "spark": [
     5342.73,
-    5290.5298,
+    5290.53,
     5100.5,
     4968.48,
-    5067.4399,
-    5137.8901,
+    5067.44,
+    5137.89,
     4869.96,
     4708.54,
-    5006.0298,
-    4697.5098,
+    5006.03,
+    4697.51,
     4711.21,
-    4915.6802,
-    5221.1699,
-    5284.5801,
-    5348.8599,
+    4915.68,
+    5221.17,
+    5284.58,
+    5348.86,
     5518.27,
-    5241.5498,
-    5223.9399,
-    5328.4102,
-    5260.8799
+    5241.55,
+    5223.94,
+    5328.41,
+    5260.88
    ]
   },
   {
@@ -1235,12 +1235,11 @@
    {
     "symbol": "AAPL",
     "name": "애플",
-    "price": 354.05,
-    "change": 4.59,
-    "pct": 1.31,
-    "date": "2026-12-08",
+    "price": 352.27,
+    "change": -1.78,
+    "pct": -0.5,
+    "date": "2026-12-09",
     "spark": [
-     348.51,
      355.63,
      354.88,
      356.27,
@@ -1259,52 +1258,20 @@
      346.85,
      345.87,
      349.46,
-     354.05
+     354.05,
+     352.27
     ],
-    "cap": 5145118859705.2,
+    "cap": 5119251593484.68,
     "rank": 1
-   },
-   {
-    "symbol": "MSFT",
-    "name": "마이크로소프트",
-    "price": 476.88,
-    "change": 18.31,
-    "pct": 3.99,
-    "date": "2026-12-08",
-    "spark": [
-     533.16,
-     521.13,
-     523.0,
-     523.88,
-     517.99,
-     506.24,
-     508.29,
-     498.3,
-     484.52,
-     492.5,
-     496.13,
-     489.93,
-     492.85,
-     487.2,
-     475.46,
-     476.54,
-     467.11,
-     450.0,
-     458.57,
-     476.88
-    ],
-    "cap": 3541403694218.4756,
-    "rank": 2
    },
    {
     "symbol": "GOOGL",
     "name": "알파벳",
-    "price": 284.55,
-    "change": -3.2,
-    "pct": -1.11,
-    "date": "2026-12-08",
+    "price": 282.54,
+    "change": -2.01,
+    "pct": -0.71,
+    "date": "2026-12-09",
     "spark": [
-     287.38,
      293.45,
      298.7,
      295.77,
@@ -1323,20 +1290,52 @@
      291.71,
      285.39,
      287.75,
-     284.55
+     284.55,
+     282.54
     ],
-    "cap": 3498257549926.758,
+    "cap": 3473546865051.2695,
+    "rank": 2
+   },
+   {
+    "symbol": "MSFT",
+    "name": "마이크로소프트",
+    "price": 457.89,
+    "change": -18.99,
+    "pct": -3.98,
+    "date": "2026-12-09",
+    "spark": [
+     521.13,
+     523.0,
+     523.88,
+     517.99,
+     506.24,
+     508.29,
+     498.3,
+     484.52,
+     492.5,
+     496.13,
+     489.93,
+     492.85,
+     487.2,
+     475.46,
+     476.54,
+     467.11,
+     450.0,
+     458.57,
+     476.88,
+     457.89
+    ],
+    "cap": 3400380332197.427,
     "rank": 3
    },
    {
     "symbol": "NVDA",
     "name": "엔비디아",
-    "price": 129.86,
-    "change": -1.01,
-    "pct": -0.77,
-    "date": "2026-12-08",
+    "price": 132.82,
+    "change": 2.96,
+    "pct": 2.28,
+    "date": "2026-12-09",
     "spark": [
-     168.89,
      173.73,
      166.19,
      162.85,
@@ -1355,20 +1354,20 @@
      150.57,
      138.81,
      130.87,
-     129.86
+     129.86,
+     132.82
     ],
-    "cap": 3135729434738.159,
+    "cap": 3207204716857.91,
     "rank": 4
    },
    {
     "symbol": "AMZN",
     "name": "아마존",
-    "price": 259.43,
-    "change": 4.17,
-    "pct": 1.63,
-    "date": "2026-12-08",
+    "price": 257.55,
+    "change": -1.88,
+    "pct": -0.72,
+    "date": "2026-12-09",
     "spark": [
-     270.87,
      266.17,
      267.44,
      266.66,
@@ -1387,20 +1386,20 @@
      258.78,
      254.52,
      255.26,
-     259.43
+     259.43,
+     257.55
     ],
-    "cap": 2805252391527.7896,
+    "cap": 2784923638713.983,
     "rank": 5
    },
    {
     "symbol": "META",
     "name": "메타",
-    "price": 660.62,
-    "change": 10.02,
-    "pct": 1.54,
-    "date": "2026-12-08",
+    "price": 651.17,
+    "change": -9.45,
+    "pct": -1.43,
+    "date": "2026-12-09",
     "spark": [
-     641.39,
      628.77,
      623.61,
      641.69,
@@ -1419,20 +1418,20 @@
      627.51,
      625.7,
      650.6,
-     660.62
+     660.62,
+     651.17
     ],
-    "cap": 1688704084075.2134,
+    "cap": 1664547573030.2463,
     "rank": 6
    },
    {
     "symbol": "AVGO",
     "name": "브로드컴",
-    "price": 312.04,
-    "change": 1.82,
-    "pct": 0.59,
-    "date": "2026-12-08",
+    "price": 316.37,
+    "change": 4.33,
+    "pct": 1.39,
+    "date": "2026-12-09",
     "spark": [
-     331.98,
      345.22,
      364.36,
      347.01,
@@ -1451,20 +1450,20 @@
      344.08,
      317.18,
      310.22,
-     312.04
+     312.04,
+     316.37
     ],
-    "cap": 1489563503864.8943,
+    "cap": 1510233257081.3105,
     "rank": 7
    },
    {
     "symbol": "TSLA",
     "name": "테슬라",
-    "price": 364.7,
-    "change": -3.42,
-    "pct": -0.93,
-    "date": "2026-12-08",
+    "price": 349.02,
+    "change": -15.68,
+    "pct": -4.3,
+    "date": "2026-12-09",
     "spark": [
-     379.78,
      390.84,
      397.45,
      390.22,
@@ -1483,20 +1482,20 @@
      424.76,
      410.65,
      368.12,
-     364.7
+     364.7,
+     349.02
     ],
-    "cap": 1441570871157.6396,
+    "cap": 1379591534886.6243,
     "rank": 8
    },
    {
     "symbol": "LLY",
     "name": "일라이 릴리",
-    "price": 1424.1,
-    "change": -4.4401,
-    "pct": -0.31,
-    "date": "2026-12-08",
+    "price": 1407.6899,
+    "change": -16.41,
+    "pct": -1.15,
+    "date": "2026-12-09",
     "spark": [
-     1432.29,
      1437.29,
      1427.28,
      1443.5,
@@ -1515,20 +1514,20 @@
      1390.95,
      1424.0699,
      1428.54,
-     1424.1
+     1424.1,
+     1407.6899
     ],
-    "cap": 1268509976900.395,
+    "cap": 1253892820496.2983,
     "rank": 9
    },
    {
     "symbol": "BRK-B",
     "name": "버크셔 해서웨이",
-    "price": 577.37,
-    "change": 1.09,
-    "pct": 0.19,
-    "date": "2026-12-08",
+    "price": 571.49,
+    "change": -5.88,
+    "pct": -1.02,
+    "date": "2026-12-09",
     "spark": [
-     583.34,
      588.24,
      589.83,
      592.94,
@@ -1547,9 +1546,10 @@
      574.46,
      581.95,
      576.28,
-     577.37
+     577.37,
+     571.49
     ],
-    "cap": 1226633659183.581,
+    "cap": 1214141475719.9119,
     "rank": 10
    }
   ],
@@ -2203,12 +2203,11 @@
    {
     "symbol": "XLK",
     "name": "기술",
-    "price": 159.55,
-    "change": 2.32,
-    "pct": 1.48,
-    "date": "2026-12-08",
+    "price": 160.87,
+    "change": 1.32,
+    "pct": 0.83,
+    "date": "2026-12-09",
     "spark": [
-     168.91,
      174.36,
      173.77,
      170.28,
@@ -2227,18 +2226,18 @@
      167.09,
      160.81,
      157.23,
-     159.55
+     159.55,
+     160.87
     ]
    },
    {
     "symbol": "XLC",
     "name": "커뮤니케이션",
-    "price": 111.77,
-    "change": 1.86,
-    "pct": 1.69,
-    "date": "2026-12-08",
+    "price": 111.34,
+    "change": -0.43,
+    "pct": -0.38,
+    "date": "2026-12-09",
     "spark": [
-     107.76,
      108.6,
      107.56,
      108.69,
@@ -2257,18 +2256,18 @@
      108.63,
      108.03,
      109.91,
-     111.77
+     111.77,
+     111.34
     ]
    },
    {
     "symbol": "XLY",
     "name": "임의소비재",
-    "price": 117.19,
-    "change": -0.14,
-    "pct": -0.12,
-    "date": "2026-12-08",
+    "price": 116.71,
+    "change": -0.48,
+    "pct": -0.41,
+    "date": "2026-12-09",
     "spark": [
-     121.05,
      120.99,
      120.46,
      119.98,
@@ -2287,18 +2286,18 @@
      120.77,
      119.95,
      117.33,
-     117.19
+     117.19,
+     116.71
     ]
    },
    {
     "symbol": "XLF",
     "name": "금융",
-    "price": 56.37,
-    "change": 0.12,
-    "pct": 0.21,
-    "date": "2026-12-08",
+    "price": 56.2,
+    "change": -0.17,
+    "pct": -0.3,
+    "date": "2026-12-09",
     "spark": [
-     58.29,
      58.63,
      58.21,
      58.68,
@@ -2317,18 +2316,18 @@
      56.6,
      56.45,
      56.25,
-     56.37
+     56.37,
+     56.2
     ]
    },
    {
     "symbol": "XLV",
     "name": "헬스케어",
-    "price": 185.1,
-    "change": -0.24,
-    "pct": -0.13,
-    "date": "2026-12-08",
+    "price": 183.81,
+    "change": -1.29,
+    "pct": -0.7,
+    "date": "2026-12-09",
     "spark": [
-     188.88,
      188.95,
      187.83,
      188.85,
@@ -2347,18 +2346,18 @@
      182.52,
      185.38,
      185.34,
-     185.1
+     185.1,
+     183.81
     ]
    },
    {
     "symbol": "XLI",
     "name": "산업재",
-    "price": 166.77,
-    "change": -0.14,
-    "pct": -0.08,
-    "date": "2026-12-08",
+    "price": 168.58,
+    "change": 1.81,
+    "pct": 1.09,
+    "date": "2026-12-09",
     "spark": [
-     168.73,
      170.97,
      169.44,
      168.78,
@@ -2377,18 +2376,18 @@
      172.3,
      170.65,
      166.91,
-     166.77
+     166.77,
+     168.58
     ]
    },
    {
     "symbol": "XLE",
     "name": "에너지",
-    "price": 62.66,
-    "change": 0.17,
-    "pct": 0.27,
-    "date": "2026-12-08",
+    "price": 62.82,
+    "change": 0.16,
+    "pct": 0.26,
+    "date": "2026-12-09",
     "spark": [
-     62.21,
      63.37,
      64.33,
      64.96,
@@ -2407,18 +2406,18 @@
      62.83,
      62.91,
      62.49,
-     62.66
+     62.66,
+     62.82
     ]
    },
    {
     "symbol": "XLP",
     "name": "필수소비재",
-    "price": 91.98,
-    "change": -0.47,
-    "pct": -0.51,
-    "date": "2026-12-08",
+    "price": 91.39,
+    "change": -0.59,
+    "pct": -0.64,
+    "date": "2026-12-09",
     "spark": [
-     91.03,
      91.45,
      91.06,
      92.35,
@@ -2437,18 +2436,18 @@
      91.7,
      92.62,
      92.45,
-     91.98
+     91.98,
+     91.39
     ]
    },
    {
     "symbol": "XLU",
     "name": "유틸리티",
     "price": 43.72,
-    "change": -0.44,
-    "pct": -1.0,
-    "date": "2026-12-08",
+    "change": 0.0,
+    "pct": 0.0,
+    "date": "2026-12-09",
     "spark": [
-     43.73,
      43.82,
      43.81,
      44.04,
@@ -2467,6 +2466,7 @@
      44.65,
      44.41,
      44.16,
+     43.72,
      43.72
     ]
    }
@@ -2688,9 +2688,9 @@
   {
    "symbol": "KRW=X",
    "name": "원/달러 환율",
-   "price": 1319.28,
-   "change": 7.5701,
-   "pct": 0.58,
+   "price": 1317.67,
+   "change": 5.9601,
+   "pct": 0.45,
    "date": "2026-12-09",
    "spark": [
     1336.26,
@@ -2712,16 +2712,16 @@
     1316.39,
     1315.91,
     1311.71,
-    1319.28
+    1317.67
    ],
    "unit": "krw"
   },
   {
    "symbol": "JPYKRW=X",
    "name": "원/엔 (100엔)",
-   "price": 8.168,
-   "change": -0.0132,
-   "pct": -0.16,
+   "price": 8.159,
+   "change": -0.0222,
+   "pct": -0.27,
    "date": "2026-12-09",
    "spark": [
     8.3646,
@@ -2743,16 +2743,16 @@
     8.1804,
     8.1883,
     8.1812,
-    8.168
+    8.159
    ],
    "unit": "krw100"
   },
   {
    "symbol": "EURKRW=X",
    "name": "원/유로",
-   "price": 1433.6,
-   "change": 8.37,
-   "pct": 0.59,
+   "price": 1434.3,
+   "change": 9.0701,
+   "pct": 0.64,
    "date": "2026-12-09",
    "spark": [
     1481.23,
@@ -2774,16 +2774,16 @@
     1425.79,
     1424.5601,
     1425.23,
-    1433.6
+    1434.3
    ],
    "unit": "krw"
   },
   {
    "symbol": "JPY=X",
    "name": "엔/달러",
-   "price": 161.189,
-   "change": 0.857,
-   "pct": 0.53,
+   "price": 161.086,
+   "change": 0.754,
+   "pct": 0.47,
    "date": "2026-12-09",
    "spark": [
     159.734,
@@ -2805,16 +2805,16 @@
     160.935,
     160.74,
     160.332,
-    161.189
+    161.086
    ],
    "unit": "jpy"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "달러 인덱스",
-   "price": 104.767,
-   "change": 0.027,
-   "pct": 0.03,
+   "price": 104.579,
+   "change": -0.161,
+   "pct": -0.15,
    "date": "2026-12-09",
    "spark": [
     102.91,
@@ -2836,19 +2836,18 @@
     104.9,
     104.64,
     104.74,
-    104.767
+    104.579
    ],
    "unit": "idx"
   },
   {
    "symbol": "^TNX",
    "name": "미국채 10년",
-   "price": 5.004,
-   "change": 0.0,
-   "pct": 0.0,
-   "date": "2026-12-08",
+   "price": 4.937,
+   "change": -0.067,
+   "pct": -1.34,
+   "date": "2026-12-09",
    "spark": [
-    4.983,
     4.998,
     5.103,
     5.154,
@@ -2867,19 +2866,19 @@
     5.076,
     5.022,
     5.004,
-    5.004
+    5.004,
+    4.937
    ],
    "unit": "pct"
   },
   {
    "symbol": "^IRX",
    "name": "미국채 3개월",
-   "price": 4.247,
-   "change": 0.015,
-   "pct": 0.35,
-   "date": "2026-12-08",
+   "price": 4.243,
+   "change": -0.004,
+   "pct": -0.09,
+   "date": "2026-12-09",
    "spark": [
-    4.115,
     4.115,
     4.128,
     4.122,
@@ -2898,16 +2897,17 @@
     4.213,
     4.218,
     4.232,
-    4.247
+    4.247,
+    4.243
    ],
    "unit": "pct"
   },
   {
    "symbol": "CL=F",
    "name": "WTI 유가",
-   "price": 82.77,
-   "change": 0.48,
-   "pct": 0.58,
+   "price": 82.32,
+   "change": 0.03,
+   "pct": 0.04,
    "date": "2026-12-09",
    "spark": [
     86.53,
@@ -2929,16 +2929,16 @@
     83.15,
     81.59,
     82.29,
-    82.77
+    82.32
    ],
    "unit": "usd"
   },
   {
    "symbol": "GC=F",
    "name": "금",
-   "price": 3796.6001,
-   "change": -0.5,
-   "pct": -0.01,
+   "price": 3853.1001,
+   "change": 56.0,
+   "pct": 1.47,
    "date": "2026-12-09",
    "spark": [
     4000.5,
@@ -2960,7 +2960,7 @@
     3783.3,
     3784.8,
     3797.1001,
-    3796.6001
+    3853.1001
    ],
    "unit": "usd"
   }
@@ -2969,146 +2969,263 @@
  "news": [
   {
    "market": "us",
-   "title": "뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nODU4OHoxeGloVGh2VTBiNXJQUmNzakx5YTRsRDRzMlQ2bUVwOHR3ZllKRmNCR1F2dUJ5cWFnZVdWTzU2M2g1d3RJeTVnWW5TTTJOcXBnTGRySUNQVUt4QWVaOUh2MHc?oc=5",
-   "source": "연합뉴스TV",
-   "published": "Tue, 08 Dec 2026 22:29:00 GMT"
+   "title": "뉴욕증시, 장 막판 낙폭 만회… 나스닥 1.5% 하락 딛고 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdpa1FycWdXcTNheXE2RkNNQzhuYUFtOURzSDNtUzBsNkNGakdEdGc2WEpKWE82Tml1NkFEME1tbFpmWnJWRjRpbGhqUWxnNDFqdVJva01mejBOZTdrVTExRXBPeW5saHVVSE9Ra3BLbzJ6VzlxOXBwak1aZmNwS0NKajJlT3ln?oc=5",
+   "source": "조선일보",
+   "published": "Wed, 09 Dec 2026 21:54:00 GMT",
+   "note": "장 막판 반전은 지수 방향보다 저가 매수세의 강도를 보여주는 신호로 볼 수 있다."
   },
   {
    "market": "us",
-   "title": "뉴욕증시, 기술주 강세에 일제히 상승…나스닥 0.8%↑",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QSFhTTUh2SzUxR0cyNTNZZ2tHTkJkRmh4clBCZDdaQjZTM3l3Z0tkdWc2YXFfUUFpaGdGSzhJd3ZndXE1NlFLMUhZZU9ZV1BvZ29ka1RudHZtclXSAWBBVV95cUxOZzNWbDhNUGUwWVRXNEd0aFItdllhWmdxWjVRb1dYTXc3V1Z3X3duQWFDQWtzOVNtSy1IMFNNUjEzaUh2TXNoZlMxTUp6d3R0elZpUzZhWXNJQzIxM2REVDM?oc=5",
-   "source": "연합뉴스",
-   "published": "Tue, 08 Dec 2026 21:24:34 GMT"
-  },
-  {
-   "market": "us",
-   "title": "글로벌 금융 인프라와 핀테크 플랫폼의 제왕 - 나스닥(NDAQ)",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzY5S0NBd18wb1hudldLRlJYVVlVY3pMc2poMDFxVXMzNXdfa1dMUUpBY3c0eUpNaV9uTERqWUhael9jaFpPRWs4am9mODZ1NFlzRGRpQXBJOW94VzBvMnRhaUFwT3BKN0RfbFRoNXJrMDJkdFdRTElxd1NkLWl4aWFrUUhCUQ?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "published": "Tue, 08 Dec 2026 23:53:00 GMT"
-  },
-  {
-   "market": "us",
-   "title": "똑같은 나스닥100 아니다…연금 ETF 1위 가른 ‘숨은 비용’",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93YTFyNXR3RnRKTkNldGk4UDlzcnk1TTQ2amhRQVNyZHVLS2kzY3ZLWUt5VVVNSFQ5X1BoOFY5MnFEU0ljaThvZzZ2WXVyZ1U3WDg2T0NR?oc=5",
-   "source": "중앙일보",
-   "published": "Wed, 09 Dec 2026 02:14:35 GMT"
-  },
-  {
-   "market": "us",
-   "title": "뉴욕증시, 기술주 강세에 반등…나스닥 0.84% 상승",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnQ21PbEtzcG8wcGE0YUE0UldGZ1hVQUh1WERNS2hPV21wTFcyZS1tZl9ZN3hLSU5zMFdBblhOakRudG01NWlaNGRTdzB3aHNxeWk1Yk1Bb3pKM09nTkM1SjNLOUN3T0Y2RG5SNERSeVY1MmRQR3fSAWZBVV95cUxOWENKNkp2NlJTd2VzV1FtYWoyejJWSmxrbERLMzduX3VSYTU2WXk3TlY1dzlUUU5Benh4ajJvWWwtazdQdFFKbmt1UzdlQnEtRS1paWZLd1pPVnRiZnZ2aWg0amFfTlE?oc=5",
-   "source": "동아일보",
-   "published": "Wed, 09 Dec 2026 00:15:00 GMT"
-  },
-  {
-   "market": "us",
-   "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wYU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5",
+   "title": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑ |",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55YzJZbW91OVlOOUZIaUdnN2MzUkN5OHRDWmJNSTRocEN5NUFHd1Itcm56SlJ2VFR1TGxrNXg1VVdjZGlzSi1ydTlCQjR4b2M1bDBDbmZoX1hreHJCWVFvOTZlMUZVTGZWV1pGeUthQkR5S0hL?oc=5",
    "source": "연합인포맥스",
-   "published": "Tue, 08 Dec 2026 21:27:09 GMT"
+   "published": "Wed, 09 Dec 2026 21:31:54 GMT",
+   "note": "필라델피아 반도체 3.3% 상승이 지수 방어의 핵심 동력이었다."
   },
   {
    "market": "us",
-   "title": "뉴욕증시, 금리 결정 앞두고 반등‥사이버보안주 껑충",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vTnU3T01kckliYzhJLVFkUFNCNVFqR0NvaUYycmNMb25nbUE2VEN4OHBCOGpFMEpHVDF3bFpKZjEwZzhINVBYUHZGaVFPeWhlTU9wRVJxMl8tMXRSM2t2Vml2eERkeVNWT2xhVHdpT2h6WndL0gF0QVVfeXFMTlgxbHpETWVZOWUyS1g3S1h4Zi1pS3pDRnFla0VMbFZkc2Y2Vi13YTlGTUYyaGpyampZaE9Fako3TEQyckl0cXRQblU2aFcwNy1UT25IakZLSll6X1B3clZMLXBzTV80TnNrNC0zNkphQzVvX1c?oc=5",
-   "source": "MBC 뉴스",
-   "published": "Tue, 08 Dec 2026 22:19:20 GMT"
-  },
-  {
-   "market": "kr",
-   "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
-   "source": "MBC 뉴스",
-   "published": "Wed, 09 Dec 2026 07:03:20 GMT",
-   "note": "미 연준 금리 인상 경계감이 하락의 배경으로 제시됐다. 대외 변수가 수급을 누른 흐름이다."
-  },
-  {
-   "market": "kr",
-   "title": "코스피, 1%대 하락…외국인·기관 ’팔자’",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56NC1td0hFMVlZZEtKbVFJcnk5dU52MjZBUXZmVjZGb2pCSldQMTFwYkk3alJzWVVZOGdHdWNHNnVaaTFqUnlNMFcyckwzMHhMbkZIS0ZlMWpjaTFlZmtBT19hdld2WHM?oc=5",
-   "source": "연합뉴스TV",
-   "published": "Wed, 09 Dec 2026 07:50:00 GMT",
-   "note": "외국인과 기관의 매도가 지수 하락을 설명하는 핵심 요인이다."
-  },
-  {
-   "market": "kr",
-   "title": "코스피, 미국 FOMC 앞두고 1%대 하락 마감",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpZktDQkM3ZmxsUS1ydjQ4T2RwQVkyWW1XVl9ld203Z29VaU5lbVEzdTBqenFFLV9oOU1aR05JbFpvVFNial9TVWNSNUNCR19FY2pzcGxxZWIyZ3l0ZlBwb2o3TTJrWnZEUHZrY2I0OA?oc=5",
-   "source": "YTN",
-   "published": "Wed, 09 Dec 2026 08:01:00 GMT",
-   "note": "FOMC를 앞둔 관망 심리가 지수 전반을 짓눌렀다."
-  },
-  {
-   "market": "kr",
-   "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wU0ZtVVVoWUZFVlRhT09JdnhWb3VSZGN0NEFwSWpwa25uSllFLWM3OU11a3lsZkgwUVAzbjZrd3dJYUowTjQwdnc3WVJ0dFZXZTBYYnQ0S3JtWEHSAWBBVV95cUxNaHducy14TG9JbWc1NlRtSWRUMTk4cHNDaDRxNGg0eFZkbzc3eVI3SDJIWG1tTTRQNWh1a2ZlSTB2MTFmWGM0RDZ0eGw3Y21aREhKdlp1d0lVZlJxaWtLcmo?oc=5",
+   "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IUVJsNTRnelV3YlhJRzJ0Snhydl9velpSeml5cGdSblB2VUJCQUxCR0VYSXp0YzJqTVJ5LWNVRmFaSDZoUFRJQld5d24yNVBOZVU3YjFtLVVSd03SAWBBVV95cUxQb0t0TmwtY3NtVWVIU3BnMnBmVm1odVY3djZRclRtUFBhZ2NmZnZDMDRVRjZXTkRpaTJQZTRRWWt3VUtUclA5SHhkQjZVYnNETHZ0ZDRmUTVDQXFTYWljZUw?oc=5",
    "source": "연합뉴스",
-   "published": "Wed, 09 Dec 2026 07:15:26 GMT",
-   "note": "슈퍼 목요일 경계가 하락 폭을 키웠다. 코스닥은 약보합에 그쳤다."
+   "published": "Wed, 09 Dec 2026 21:19:56 GMT",
+   "note": "보합권 마감으로 연준 발언에 대한 시장의 반응은 제한적이었다."
   },
   {
-   "market": "kr",
-   "title": "[마감시황] 반도체 약세에 코스피·코스닥 하락 마감…바이오는 강세",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SczVHZXYyLVJYWVNDNmQ3ekpKWVoxcE54aEpQWTlONG4zT0tRQnhiQjJuWjlybWNLTU8tdDlmbVY0SDVuVnRtUnJjamlPbXFYZFRmaUxGdjBsQQ?oc=5",
+   "market": "us",
+   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5",
+   "source": "서울신문",
+   "published": "Wed, 09 Dec 2026 21:10:12 GMT",
+   "note": "나스닥 계열만 상승하며 지수별 온도차가 뚜렷했다."
+  },
+  {
+   "market": "us",
+   "title": "금리 인상 버틴 뉴욕증시‥혼조세 마감",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqRHJ1NHBGMjlhd2xxbkdIRGphdExHYXlrWFZ0MldEMk42NjFvNTA0Z3ZISi1DSDdvQ0tGdUxfUnVXbW9hNEhIRDZLc0ptckhrMHFfSllzeGZyajR4YnVlbFBlX3A3TGJMTVNsY1RWUFdad1NiRU10alVR0gF6QVVfeXFMTXJBM2N6RXJuaFk4UUwwZVVMbEN4bDNGNnd2TW9BWjRTakd6S0twSkdQZU9tNUVWckdWeXhDTFR3MVAxM281c0kzYnAzdHQxT3kzd1hDRG53VDNicGMtREc4OFV1angtZTJ0Y3dzdm4xNGlQX1N6TjV5M1E?oc=5",
+   "source": "MBC 뉴스",
+   "published": "Wed, 09 Dec 2026 22:53:31 GMT",
+   "note": "금리 인상 우려가 지수 상단을 제한하는 흐름이 확인됐다."
+  },
+  {
+   "market": "us",
+   "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "Wed, 09 Dec 2026 22:59:23 GMT"
+  },
+  {
+   "market": "us",
+   "title": "美 Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUy03bUlvTFlidTh4cjVpMnZMZHRIZlFzYWJoNE1lazlBOUs4enppZFdBRWxYcWRyQnRWTzJ3WjlzTnBwYkpCcUdqVE9zQ2ZjM1pGSnVwVkQ1Zw?oc=5",
    "source": "한국경제",
-   "published": "Wed, 09 Dec 2026 07:37:07 GMT",
-   "note": "반도체 약세가 지수 하락을 이끌었다. 바이오 업종은 강세를 보였다는 점이 대비된다."
+   "published": "Wed, 09 Dec 2026 19:39:06 GMT",
+   "note": "긴축 경계는 여전히 지수 상단을 누르는 변수로 남아 있다."
   },
   {
    "market": "kr",
-   "title": "코스피, 1%대 하락 출발…코스닥도 1%대 약세",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UN1BRd3NveGVLYlFPZHg0bGRBY2xmSS0tVF9qeGVSTWgwZGpMTmVGdVFVcC01czNabUV4anJjRkdoLTIxNm5sLVBVOTY2LUZITGgtME9RREUwNXBaNE5UR282ZHQ0QQ?oc=5",
-   "source": "KBS 뉴스",
-   "published": "Wed, 09 Dec 2026 00:34:00 GMT"
+   "title": "[코스피·코스닥 전 거래일(9일) 주요공시]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vTVlsOVhzVElLaUQ5cVNTdjBZSFJJSG1SNlU2Vk1vWVZxMGdVSjgzS0tGV2pCLUZtMnpPLTR1NEViMXE4Rko2MlZpTWh2QUdyY0Zub21CbU9KR1HSAWBBVV95cUxQSm5ZTG5YRDB2TEs4M3NzQ1FTQ093WHFXRkZIUnQwSnpGRHFnUkRuMnhFODJzbnRqZ282alkzSE5EMWFVaE5vTG1GLXBTODFtYjRFYjFuZllhaUdHZzhtYnY?oc=5",
+   "source": "연합뉴스",
+   "published": "Wed, 09 Dec 2026 21:05:00 GMT"
   },
   {
    "market": "kr",
-   "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEZKVXNSbmRMQTM1dHZFeERTbFB0Qi1ta2xfaFFabGFEcEJacWtBV0xyOVZJNy00NE51cU81djg3VllXSzRtTXVuWDVJZFBmWkQ4WFpHb0RrYnRrZEQ5WVNvOEhaOXBlWnQwck1CcS1LOF8zb3FJV3lVM0ZldUk1UDl0YWVtNDFO0gGcAUFVX3lxTE80MTVLMUZfYVZqdTZTVm5lRTZmeGhROTVFUXJKUU5rU0ZzWmhDLU5xWGUyZS1LejZSY3pwcGYzRFc1elpIelpPSXd6XzAzVVNWc09fS1BrNGc4WVctTkk0WDhRSGc5bFI4T3NVOGVDTk4wT1M1QlN3LUR5Z0VVX09QZUtzMWVMLVg0cTdZRktScEJQa0ZUZWlHZHVFMg?oc=5",
-   "source": "Chosunbiz",
-   "published": "Wed, 09 Dec 2026 07:07:00 GMT",
-   "note": "FOMC와 엔비디아 보고서를 앞둔 경계감이 지수 하락의 배경으로 정리됐다."
+   "title": "[AI MY 증시전망] 엔비디아 보고서 제출·브로드컴 깜짝 실적…\"코스피 상승 출빌\"",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRGVLTDhwSHlQV2gySkNMQnJRd09ZLWpSRU5UM25ZSUtlWF94SHU4REMtSnFSbVBiNHFXU01vRlc0NUpHSDBEVXVhajlxQXRkbmVJR0JJcnFLaE9f?oc=5",
+   "source": "뉴스핌",
+   "published": "Wed, 09 Dec 2026 23:10:00 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "코스피, 1%대 하락 마감…’슈퍼 목요일’ 경계감",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55WGVlMy1qRmwwYmdIUlRBYlB0czVNVWc1RXFlR0VESURlemVBMGJWaEVvVWJRMmxFYXRkSVBJRENVMU9paXVIZVRFU0ZITzROZzUyeVZ2MEZVcXdZeVFHRVFRUEkwUGc?oc=5",
+   "source": "연합뉴스TV",
+   "published": "Wed, 09 Dec 2026 11:16:00 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "\"매파적 FOMC에도 불확실성 완화…반도체 중심 코스피 회복 기대\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NNjlHa3lfT2Fhc2FZOWZzTjlYRjJhaUZQcDNSYlRQN0pPbzdDNXBsZEd0b3c5Sll2VkdDV0pYSTg0b0oxX1dMUll2SDRKMlJrUTlWLV94eUIyazRnZGJJWEpGYkxzdDVEbnhSZjJLOFo?oc=5",
+   "source": "연합인포맥스",
+   "published": "Wed, 09 Dec 2026 23:01:37 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "본질 찾은 최광진의 IBK증권…코스닥 50개사 투자 연결",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sT0ZsdFFDdHhTeHQwV1E3Z0R3WlM0LVFJdlJ5MmZXM2FFXzB6MWdEMEdUSTJxVkNvME1FdmI4WllJN2c5U3RMTGFEcGpSZGM?oc=5",
+   "source": "딜사이트",
+   "published": "Wed, 09 Dec 2026 22:15:00 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "코스피·코스닥 초반 약세…美 반도체 투심냉각 부담",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBybHRkZlZnVzZkQjRnUFhfNW15RUhNY2lIMjY2TWxrUlVsZy14eXl4amlLOWhrOWItSlRnUkNfQXhqQVVuVHdoeWNGbVlZUGRrTk0xMkRweU81OTE1MDhaS2VlOXBwaHdu0gFuQVVfeXFMUEwyYkt6SU5sMFpKalp3M0NQMkcwam5WSWxic1BpVndjOWJzMVZwYzhQQ09HalA4TFd0dU1CdFg0NFFCc3NWZlhOXzRlNUI2blc1dmVQMXNQb2NaWWJSNnlTOU9wLVVrSWtpTGJtVnc?oc=5",
+   "source": "머니투데이",
+   "published": "Wed, 09 Dec 2026 11:48:45 GMT"
+  },
+  {
+   "market": "kr",
+   "title": "코스피 ‘슈퍼 목요일’ 경계감에 5300선 반납…삼전닉스 약세",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DTjRhclRfcXA4WndVaFpIeUlUOXNBOEVWZk0yQUhXU3NlRUdtUzR5WVNTeHFlM2daRWJDaHJjNUkxbTc3d0J3ZGxsaHRTLTRjSnc?oc=5",
+   "source": "매일경제",
+   "published": "Wed, 09 Dec 2026 06:56:04 GMT"
   }
  ],
- "analysis": null,
+ "analysis": {
+  "triggers": [
+   "비트코인 +6.45%"
+  ],
+  "trig": {
+   "us": [],
+   "kr": [],
+   "crypto": [
+    "비트코인 +6.45%"
+   ],
+   "crypto_part": true
+  },
+  "title": "비트코인 6%대 급등, 5만달러 회복의 배경",
+  "summary": "비트코인은 9일(현지시간) 6.45% 오른 5만349달러로 마감하며 지난 4일 이후 처음 5만달러를 회복했다. 양자컴퓨터 보안 우려 완화, 숏 청산, ETF 자금 복귀, 연준 금리 인상 부담 해소가 겹쳤지만 공포탐욕지수는 5로 극단적 공포 구간에 머물렀다.",
+  "parts": [
+   {
+    "market": "crypto",
+    "title": "양자 공포 완화에 5만달러 회복",
+    "summary": "비트코인은 6.45% 상승한 5만349달러, 이더리움은 5.56% 상승한 1,508달러를 기록했다. 구글 연구진 보고서로 양자컴퓨터 우려가 누그러지고 숏 포지션 청산과 ETF 자금 유입이 더해졌다. 다만 공포탐욕지수가 5(전일 7)로 극단적 공포라 반등의 지속성은 불투명하다.",
+    "causes": [
+     {
+      "title": "구글 보고서로 양자 우려 완화",
+      "weight": "높음",
+      "detail": "구글 퀀텀 AI와 스웨덴 KTH 연구진이 비트코인 양자 공격 위험을 다룬 보고서를 내놓았고, 시장에서는 이를 우려 완화 재료로 받아들였다. 이 소식에 비트코인은 6.5% 올라 지난 4일 이후 처음 5만달러를 넘었다. 다만 보고서는 실제 양자컴퓨터 실험이 아닌 이론적 추산이다. 비트코인 보안 컨소시엄도 현재 비트코인에 달라지는 것은 없다고 밝혔다. 실질 위험이 해소된 것이 아니라 과도했던 공포가 되돌려진 성격이 강하다."
+     },
+     {
+      "title": "숏 청산과 기술적 반발 매수",
+      "weight": "높음",
+      "detail": "하락에 베팅한 포지션이 대거 정리됐고, 24시간 동안 약 2억1,000만달러 규모의 비트코인 숏 포지션이 청산됐다고 보도됐다. 지난 5일 4만810달러까지 밀려 2024년 1월 이후 최저치를 찍은 만큼 낙폭 과대에 따른 반발 매수도 유입됐다. 이런 숏커버링이 상승 폭을 키웠다. 앞서 7일 반등도 숏커버링이 이끌었다는 분석이 나왔다."
+     },
+     {
+      "title": "현물 ETF 자금 복귀",
+      "weight": "중간",
+      "detail": "미국 현물 비트코인 ETF에는 8일 4억1,800만달러가 순유입됐다. 이는 10월 21일 이후 하루 기준 가장 큰 규모이고, 7일 2억1,400만달러에 이어 이틀 연속 유입이다. 이에 앞서 11월에는 역대 최대인 62억달러가 순유출됐다. 이틀간 유입액은 직전 이탈분의 절반 수준이라 추세 반전으로 보기에는 이르다는 신중론도 나온다."
+     },
+     {
+      "title": "연준 인상 불확실성 해소",
+      "weight": "중간",
+      "detail": "연준은 9일 FOMC에서 기준금리를 0.25%p 인상해 4.00~4.25%로 만장일치 결정했다. 내년 말 금리 전망 중간값은 4.6%로 올라 추가 인상이 시사됐다. 다만 시장에서는 인상이 상당 부분 선반영됐다고 받아들였고, 장중 낙폭을 되돌린 뉴욕 증시와 함께 위험자산 심리가 회복됐다. 이날 나스닥은 0.16% 상승했고 필라델피아 반도체지수는 3.29% 올랐다."
+     }
+    ],
+    "reaction": "가상자산 관련주가 급등했다. 코인베이스는 약 10%, 스트래티지는 약 9%, 마라홀딩스는 16%대 상승했다. 알트코인도 동반 상승했지만 상승률은 비트코인(6.45%)이 이더리움(5.56%), 솔라나(4.06%), 리플(3.11%)보다 컸다. 국내 시세 기준 비트코인은 6,788만원(+6.42%)이고 김치 프리미엄은 약 2.32%로, 과열이라기보다 평시 범위의 소폭 프리미엄이다.",
+    "outlook": {
+     "stance": "중립",
+     "horizon": "1~2주",
+     "reason": "ETF 유입 재개와 숏커버링은 반등 근거지만, 공포탐욕지수가 5로 극단적 공포이고 ETF 유입도 이틀에 그쳤다. 반등 대부분이 숏커버링에서 나온 만큼 현물 수요가 이어지는지가 관건이다. 10일 CPI 같은 거시 변수에 따라 위험자산 변동성이 커질 수 있다.",
+     "scenarios": [
+      {
+       "name": "기본",
+       "likelihood": "높음",
+       "direction": "flat",
+       "desc": "ETF 유입이 이어지되 규모가 제한적이면 5만달러 안팎에서 등락하며 지지 여부를 시험하는 박스권 흐름이 나타날 수 있다."
+      },
+      {
+       "name": "상방",
+       "likelihood": "중간",
+       "direction": "up",
+       "desc": "ETF 순유입이 며칠 연속 이어지고 CPI가 안정적으로 나오며 주식시장 위험선호가 유지되면 5만달러 위에서 안착을 시도할 수 있다."
+      },
+      {
+       "name": "하방",
+       "likelihood": "중간",
+       "direction": "down",
+       "desc": "ETF 유입이 끊기거나 양자 보안 논란이 재부각되고, CPI 후 금리 인상 경계가 커지면 5만달러를 반납하고 지난 5일 저점(4만810달러) 부근을 다시 시험할 수 있다."
+      }
+     ],
+     "levels": [
+      "5만달러(회복 후 지지 여부)",
+      "4만6,000~4만7,000달러(7일 종가 4만7,399달러 부근)",
+      "4만810달러(12월 5일 장중 저점)"
+     ]
+    }
+   }
+  ],
+  "link": "미국 증시가 연준 충격을 딛고 반도체주와 가상자산 관련주 중심으로 낙폭을 만회하면서 위험자산 심리가 비트코인에도 우호적으로 작용했다. 반대로 비트코인 반등은 코인베이스·스트래티지 같은 관련주를 통해 나스닥 심리에도 영향을 주는 상호 경로가 있다.",
+  "history": "이번 급락·반등 국면에서 비트코인은 12월 5일 장중 저점 4만810달러에서 7일 종가 4만7,399달러까지 약 16% 반등했지만, 이후에도 극단적 공포가 이어졌다. 당시에도 반등의 주된 동력이 숏커버링으로 지목됐고 ETF 자금이 며칠 연속 들어오는지가 추세 회복의 판단 기준으로 제시됐다.",
+  "watch": [
+   "12월 10일 22:30(KST) 미국 11월 CPI와 연준 금리 인상 경로 재평가",
+   "미국 현물 비트코인 ETF의 일별 순유입·유출 지속 여부",
+   "12월 15일 22:30 미국 11월 PPI, 12월 16일 22:30 소매판매",
+   "양자컴퓨터 보안 논란 관련 후속 보도와 공포탐욕지수(현재 5) 회복 여부"
+  ],
+  "sources": [
+   {
+    "title": "구글 보고서에 한숨 돌린 비트코인…6.5% 급등하며 5만달러 회복",
+    "url": "https://m.news.nate.com/view/20261210n00743"
+   },
+   {
+    "title": "[美증시 특징주] 비트코인 5만달러 회복 가상화폐 테마 급등…마라홀딩스 16% 폭등",
+    "url": "https://www.mediapen.com/news/view/1143689"
+   },
+   {
+    "title": "美 연준 금리 인상에도 비트코인 5만달러 선방",
+    "url": "https://m.news.nate.com/view/20261210n04257"
+   },
+   {
+    "title": "12월 9일 저녁 팟캐스트 — 미국 현물 비트코인 ETF 4억1800만달러 유입",
+    "url": "https://www.tokenpost.kr/news/insights/451969"
+   },
+   {
+    "title": "비트코인 ETF에 이틀 연속 6억 3,201만 달러 복귀…직전 이탈의 절반 수준에 그쳤다",
+    "url": "https://www.wikitree.co.kr/articles/1181901"
+   },
+   {
+    "title": "비트플래닛 \"양자 전환 경고에 밀린 비트코인⋯회복은 ETF 자금 유입이 관건\"",
+    "url": "https://www.etoday.co.kr/news/view/2658747"
+   },
+   {
+    "title": "뉴욕증시, '매파 연준'에도 보합 마감⋯반도체지수 3.3%↑·마이크론 11%↑[종합]",
+    "url": "https://www.etoday.co.kr/news/view/2659057"
+   },
+   {
+    "title": "금리 인상에도 버텼다…뉴욕증시 혼조 마감",
+    "url": "https://www.hankyung.com/article/2026121005667"
+   }
+  ],
+  "origin": "2026-12-10-morning"
+ },
  "analysis_ref": null,
- "focus": "kr",
+ "focus": "us",
  "market_date": "2026-12-09",
  "drivers": [
-  "외국인과 기관의 동반 순매도가 지수 하락을 이끌었다는 뉴스가 나왔다.",
-  "반도체 업종이 2.32% 하락하며 지수 낙폭을 키웠다. 삼성전자와 SK하이닉스 등 시가총액 상위 종목이 약세를 보였다.",
-  "미국 FOMC와 엔비디아 관련 보고서를 앞둔 경계감이 관망 심리를 키웠다는 뉴스가 이어졌다. 다만 삼성바이오로직스 등 일부 대형주는 강세를 보였다."
+  "연준 FOMC 성명(현지 12/9 발표) 이후 매파적 해석이 나오며 지수가 장중 출렁였고, 막판 반도체 매수세가 낙폭을 되돌렸다.",
+  "필라델피아 반도체 지수가 3.29% 오르며 나스닥 상승을 이끌었고, 나스닥 100은 0.60% 올랐지만 다우는 0.01% 내렸다.",
+  "빅테크는 엇갈렸다. 엔비디아는 2.28% 올랐으나 마이크로소프트는 3.98%, 테슬라는 4.30% 하락했고, 기술 섹터는 0.83% 상승했다."
  ],
  "outlook": {
   "stance": "중립",
   "horizon": "다음 거래일~1주",
-  "reason": "코스피는 20일 이동평균(5,112.21)과 5일 이동평균(5,314.61) 사이에 위치하며, 20일 고점 대비 4.66% 낮다. 5일 수익률은 -1.64%로 단기 약세가 이어지고 있다. 다음 거래일 쿼드러플 위칭과 FOMC 관련 경계감이 있어 방향성을 판단하기에는 근거가 부족하다.",
+  "reason": "나스닥 종합은 종가 24,063.38로 5일 이동평균 24,175.07과 20일 이동평균 24,305.78을 모두 밑돌고 있다. 필라델피아 반도체는 20일 고점 대비 12.65% 낮아 반등의 지속성이 변수다. 11월 CPI 발표를 앞두고 있어 방향성 판단은 유보하는 것이 적절하다.",
   "scenarios": [
    {
     "name": "기본",
-    "likelihood": "중간",
+    "likelihood": "높음",
     "direction": "flat",
-    "desc": "5,112선 위에서 등락을 반복하며 5,314선 아래 박스권 흐름을 보일 가능성이 있다. 외국인 수급이 뚜렷하게 돌아서지 않을 때 나타날 수 있다."
+    "desc": "CPI 발표 전까지 관망세가 이어지며 지수가 20일 이동평균 부근에서 등락하는 흐름이다."
    },
    {
     "name": "상방",
-    "likelihood": "낮음",
+    "likelihood": "중간",
     "direction": "up",
-    "desc": "반도체 업종이 반등하고 5일선 5,314.61을 회복하면 20일 고점 5,518.27 부근을 시험할 수 있다. 외국인 순매수 전환이 전제가 된다."
+    "desc": "CPI가 긴축 우려를 누그러뜨리고 반도체 강세가 이어지면 나스닥 종합이 20일 이동평균 24,305선을 회복할 수 있다."
    },
    {
     "name": "하방",
     "likelihood": "중간",
     "direction": "down",
-    "desc": "20일 이동평균 5,112선이 무너지면 하락 폭이 커질 수 있다. 이 경우 20일 저점 4,697.51이 다음 지지선으로 거론된다."
+    "desc": "물가 지표가 예상보다 강하면 금리 인상 우려가 재부각되며 5일 이동평균 24,175선 아래로 밀리고, 하락이 깊어지면 20일 저점 22,617선까지 부담이 커질 수 있다."
    }
   ],
   "levels": [
-   "코스피 20일 이동평균 5,112선",
-   "코스피 5일 이동평균 5,314선",
-   "코스피 20일 고점 5,518선"
+   "나스닥 종합 20일 이동평균 24,305.78",
+   "나스닥 종합 5일 이동평균 24,175.07",
+   "나스닥 종합 20일 고점 25,466.19 / 저점 22,617.73"
   ]
  }
 }
